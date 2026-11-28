@@ -1,90 +1,90 @@
 {
-  "updated": "2026-11-28T00:13:34Z",
+  "updated": "2026-11-28T18:09:09Z",
   "afd": {
-    "issued": "2026-11-27T18:04:00+00:00",
+    "issued": "2026-11-28T11:19:00+00:00",
     "office": "NWS Grand Junction",
     "url": "https://forecast.weather.gov/product.php?site=GJT&issuedby=GJT&product=AFD&format=txt&version=1&glossary=0",
     "bullets": [
-      "Viernes: seco y templado en la tarde; la nieve llega por la noche y se queda hasta el domingo temprano.",
-      "Sábado es el día fuerte: las tasas de nieve más altas se esperan entre las 5 am y las 5 pm, con ráfagas de 40 a 50 mph y nieve soplada; hay avisos de clima invernal de 5 pm del viernes a 5 am del domingo, con 4 a 8 pulgadas en el corredor de I-70 (Vail y Vail Pass) y en las montañas Gore y Elk.",
-      "Domingo y lunes: una cresta pasajera trae clima más seco y tranquilo.",
-      "A mitad de semana (martes-jueves) podría llegar otro sistema con río atmosférico, pero los modelos discrepan mucho: puede ir de una buena nevada a casi nada, con poca confianza."
+      "Sábado es el día fuerte: la nieve más pesada cae entre las 8 am y las 2 pm, con posibles chubascos intensos y ráfagas de 40 a 50 mph; hay avisos de clima invernal hasta las 5 am del domingo con 4 a 8 pulgadas en el corredor de I-70 (Vail y Vail Pass) y en las montañas Gore y Elk.",
+      "Domingo y lunes: una cresta pasajera trae tiempo más seco; solo quedan algunos chubascos aislados el domingo y, el lunes, menos de 25% de probabilidad en el norte, casi sin acumulación.",
+      "Un nuevo sistema llega de martes en la noche a jueves con humedad de un río atmosférico, pero su impacto es incierto: lo más fuerte sería en las San Juan y los modelos cambian mucho de corrida a corrida.",
+      "La confianza para el sistema de mitad de semana es baja; el NWS espera tener una mejor idea el lunes."
     ]
   },
   "nws": {
-    "issued": "2026-11-27T21:26:56+00:00",
+    "issued": "2026-11-28T09:57:13+00:00",
     "periods": [
       {
-        "name": "Esta tarde",
-        "text": "Mayormente nublado, máxima cerca de 32 °F. Viento del oeste de unas 15 mph."
+        "name": "Hoy",
+        "text": "Chubascos de nieve antes de las 11 am, luego chubascos y ligera posibilidad de tormentas. Nublado, máxima cerca de 27 °F. Viento del oeste-noroeste de 10 a 15 mph, con ráfagas de hasta 40 mph. Probabilidad de precipitación de 100%. Posible acumulación de 3 a 7 pulgadas."
       },
       {
         "name": "Esta noche",
-        "text": "Chubascos de nieve de 7 pm a 5 am, luego chubascos y posible nieve soplada. Mayormente nublado, mínima cerca de 25 °F. Viento del oeste de 10 a 15 mph, con ráfagas de hasta 35 mph. Probabilidad de precipitación de 90%. Posible acumulación de 3 a 5 pulgadas."
-      },
-      {
-        "name": "Sábado",
-        "text": "Chubascos de nieve y nieve soplada en algunas zonas. Nublado, máxima cerca de 28 °F. Viento del oeste-noroeste de 15 a 20 mph, con ráfagas de hasta 35 mph. Probabilidad de precipitación de 90%. Posible acumulación de 3 a 5 pulgadas."
-      },
-      {
-        "name": "Sábado en la noche",
-        "text": "Posibles chubascos de nieve antes de las 11 pm. Parcialmente nublado, mínima cerca de 6 °F. Viento del oeste-suroeste de 5 a 15 mph, con ráfagas de hasta 30 mph. Probabilidad de precipitación de 50%. Posible acumulación de menos de media pulgada."
+        "text": "Ligera probabilidad de chubascos de nieve entre 7 y 9 pm. Parcialmente nublado, mínima cerca de 7 °F. Viento del oeste de 0 a 15 mph, con ráfagas de hasta 35 mph. Probabilidad de precipitación de 20%. Posible acumulación de menos de media pulgada."
       },
       {
         "name": "Domingo",
-        "text": "Soleado, máxima cerca de 25 °F. Viento del suroeste de unas 5 mph."
+        "text": "Soleado, máxima cerca de 25 °F. Viento del oeste-suroeste de 0 a 5 mph."
       },
       {
         "name": "Domingo en la noche",
-        "text": "Mayormente despejado, mínima cerca de 18 °F."
+        "text": "Mayormente despejado, mínima cerca de 16 °F. Viento del sur-suroeste de 5 a 10 mph."
       },
       {
         "name": "Lunes",
-        "text": "Mayormente soleado, máxima cerca de 27 °F."
+        "text": "Mayormente soleado, máxima cerca de 27 °F. Viento del oeste-suroeste de 5 a 10 mph, con ráfagas de hasta 25 mph."
       },
       {
         "name": "Lunes en la noche",
-        "text": "Mayormente nublado, mínima cerca de 20 °F."
+        "text": "Mayormente nublado, mínima cerca de 18 °F."
       },
       {
         "name": "Martes",
-        "text": "Parcialmente soleado, máxima cerca de 32 °F."
+        "text": "Parcialmente soleado, máxima cerca de 30 °F."
       },
       {
         "name": "Martes en la noche",
-        "text": "Parcialmente nublado, mínima cerca de 21 °F."
+        "text": "Mayormente nublado, mínima cerca de 19 °F."
       },
       {
         "name": "Miércoles",
-        "text": "Probables chubascos de nieve después de las 11 am. Parcialmente soleado, máxima cerca de 30 °F. Posible acumulación de menos de una pulgada."
+        "text": "Probables chubascos de nieve después de las 11 am. Parcialmente soleado, máxima cerca de 30 °F. Poca o ninguna acumulación."
       },
       {
         "name": "Miércoles en la noche",
-        "text": "Probables chubascos de nieve. Mayormente nublado, mínima cerca de 21 °F. Posible acumulación de 1 a 2 pulgadas."
+        "text": "Probables chubascos de nieve. Mayormente nublado, mínima cerca de 21 °F. Posible acumulación de menos de una pulgada."
       },
       {
         "name": "Jueves",
-        "text": "Posibles chubascos de nieve. Parcialmente soleado, máxima cerca de 25 °F. Posible acumulación de menos de media pulgada."
+        "text": "Probables chubascos de nieve. Parcialmente soleado, máxima cerca de 26 °F. Posible acumulación de menos de media pulgada."
       },
       {
         "name": "Jueves en la noche",
-        "text": "Posibles chubascos de nieve. Mayormente nublado, mínima cerca de 21 °F."
+        "text": "Probables chubascos de nieve antes de las 11 pm. Mayormente nublado, mínima cerca de 17 °F."
+      },
+      {
+        "name": "Viernes",
+        "text": "Probables chubascos de nieve después de las 11 am. Parcialmente soleado, máxima cerca de 27 °F."
+      },
+      {
+        "name": "Viernes en la noche",
+        "text": "Probables chubascos de nieve. Mayormente nublado, mínima cerca de 17 °F."
       }
     ]
   },
   "discussion": {
     "source": "OpenSnow · Vail Daily Snow",
     "author": "Joel Gratz",
-    "date": "2026-11-26",
-    "headline": "Seco hasta el viernes, luego tormenta el sábado",
+    "date": "2026-11-27",
+    "headline": "Se acerca un sábado nevado",
     "url": "https://opensnow.com/dailysnow/vail"
   },
   "news": {
-    "checked": "2026-11-27",
+    "checked": "2026-11-28",
     "signal": 0,
     "announced_date": null,
     "label": "Sin señales",
-    "summary": "Los Back Bowls siguen cerrados (0 de 55 pistas abiertas) y no hay anuncios ni reportes de trabajos de apertura. La tormenta del viernes en la noche y el sábado podría cambiar el panorama.",
+    "summary": "Los Back Bowls siguen cerrados (0 de 55 pistas abiertas) y no hay anuncios ni reportes de trabajos de apertura; la tormenta de hoy podría cambiar el panorama.",
     "items": [
       {
         "title": "Vail Mountain abre terreno nuevo en Acción de Gracias",
@@ -109,12 +109,6 @@
         "source": "Vail Daily",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0c2Q0tBdTJJdS1LOXBYZE9rUGJVNmdGMHQ4V2dyVEM5NjZWVUhmSTNSX3htV0t1NFF0TC1lelNPZHZ5NWlHVlFyWWxWSXN4c183VGdHOWQtdkRkYjNCRC14aXJ6cGhDQUdXbVloVndwbWJURVAwempISklFb3dheUhIbDZJQnBYMEZCbnctTGhxUFR1Z1F0UjNUTy01MUVlRjRNanlkemlGTFZYUmI0OENTRnN2OUpYNUE?oc=5",
         "date": "2026-11-21"
-      },
-      {
-        "title": "Vail abre la temporada 2026-27 con terreno limitado (13 nov)",
-        "source": "Unofficial Networks",
-        "url": "https://unofficialnetworks.com/2026/11/12/vail-mountain-opens-tomorrow/",
-        "date": "2026-11-12"
       }
     ]
   }
