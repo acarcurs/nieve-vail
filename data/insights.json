@@ -1,115 +1,115 @@
 {
-  "updated": "2026-11-28T18:09:09Z",
-  "afd": {
-    "issued": "2026-11-28T11:19:00+00:00",
-    "office": "NWS Grand Junction",
-    "url": "https://forecast.weather.gov/product.php?site=GJT&issuedby=GJT&product=AFD&format=txt&version=1&glossary=0",
-    "bullets": [
-      "Sábado es el día fuerte: la nieve más pesada cae entre las 8 am y las 2 pm, con posibles chubascos intensos y ráfagas de 40 a 50 mph; hay avisos de clima invernal hasta las 5 am del domingo con 4 a 8 pulgadas en el corredor de I-70 (Vail y Vail Pass) y en las montañas Gore y Elk.",
-      "Domingo y lunes: una cresta pasajera trae tiempo más seco; solo quedan algunos chubascos aislados el domingo y, el lunes, menos de 25% de probabilidad en el norte, casi sin acumulación.",
-      "Un nuevo sistema llega de martes en la noche a jueves con humedad de un río atmosférico, pero su impacto es incierto: lo más fuerte sería en las San Juan y los modelos cambian mucho de corrida a corrida.",
-      "La confianza para el sistema de mitad de semana es baja; el NWS espera tener una mejor idea el lunes."
-    ]
-  },
-  "nws": {
-    "issued": "2026-11-28T09:57:13+00:00",
-    "periods": [
-      {
-        "name": "Hoy",
-        "text": "Chubascos de nieve antes de las 11 am, luego chubascos y ligera posibilidad de tormentas. Nublado, máxima cerca de 27 °F. Viento del oeste-noroeste de 10 a 15 mph, con ráfagas de hasta 40 mph. Probabilidad de precipitación de 100%. Posible acumulación de 3 a 7 pulgadas."
-      },
-      {
-        "name": "Esta noche",
-        "text": "Ligera probabilidad de chubascos de nieve entre 7 y 9 pm. Parcialmente nublado, mínima cerca de 7 °F. Viento del oeste de 0 a 15 mph, con ráfagas de hasta 35 mph. Probabilidad de precipitación de 20%. Posible acumulación de menos de media pulgada."
-      },
-      {
-        "name": "Domingo",
-        "text": "Soleado, máxima cerca de 25 °F. Viento del oeste-suroeste de 0 a 5 mph."
-      },
-      {
-        "name": "Domingo en la noche",
-        "text": "Mayormente despejado, mínima cerca de 16 °F. Viento del sur-suroeste de 5 a 10 mph."
-      },
-      {
-        "name": "Lunes",
-        "text": "Mayormente soleado, máxima cerca de 27 °F. Viento del oeste-suroeste de 5 a 10 mph, con ráfagas de hasta 25 mph."
-      },
-      {
-        "name": "Lunes en la noche",
-        "text": "Mayormente nublado, mínima cerca de 18 °F."
-      },
-      {
-        "name": "Martes",
-        "text": "Parcialmente soleado, máxima cerca de 30 °F."
-      },
-      {
-        "name": "Martes en la noche",
-        "text": "Mayormente nublado, mínima cerca de 19 °F."
-      },
-      {
-        "name": "Miércoles",
-        "text": "Probables chubascos de nieve después de las 11 am. Parcialmente soleado, máxima cerca de 30 °F. Poca o ninguna acumulación."
-      },
-      {
-        "name": "Miércoles en la noche",
-        "text": "Probables chubascos de nieve. Mayormente nublado, mínima cerca de 21 °F. Posible acumulación de menos de una pulgada."
-      },
-      {
-        "name": "Jueves",
-        "text": "Probables chubascos de nieve. Parcialmente soleado, máxima cerca de 26 °F. Posible acumulación de menos de media pulgada."
-      },
-      {
-        "name": "Jueves en la noche",
-        "text": "Probables chubascos de nieve antes de las 11 pm. Mayormente nublado, mínima cerca de 17 °F."
-      },
-      {
-        "name": "Viernes",
-        "text": "Probables chubascos de nieve después de las 11 am. Parcialmente soleado, máxima cerca de 27 °F."
-      },
-      {
-        "name": "Viernes en la noche",
-        "text": "Probables chubascos de nieve. Mayormente nublado, mínima cerca de 17 °F."
-      }
-    ]
-  },
-  "discussion": {
-    "source": "OpenSnow · Vail Daily Snow",
-    "author": "Joel Gratz",
-    "date": "2026-11-27",
-    "headline": "Se acerca un sábado nevado",
-    "url": "https://opensnow.com/dailysnow/vail"
-  },
-  "news": {
-    "checked": "2026-11-28",
-    "signal": 0,
-    "announced_date": null,
-    "label": "Sin señales",
-    "summary": "Los Back Bowls siguen cerrados (0 de 55 pistas abiertas) y no hay anuncios ni reportes de trabajos de apertura; la tormenta de hoy podría cambiar el panorama.",
-    "items": [
-      {
-        "title": "Vail Mountain abre terreno nuevo en Acción de Gracias",
-        "source": "Vail Daily",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRUM5ckhYTjRoUHI0NUxiTmtZZ0FSSlIteXByaFNaTmlhTE1tUm9NVmJvb3o2R0d6ZUlycEpFaVVKc2hUYVpZVkZrd09NR1JZb2poV21iRWZQa3FHdkJyYnVHYjFaQWlVYVVzWlRoMzZiUFo2eDc2dnZ2Sm56dVZ1TEliYXhFQQ?oc=5",
-        "date": "2026-11-26"
-      },
-      {
-        "title": "Vail ya abrió; Beaver Creek retrasa su apertura al 28 de noviembre",
-        "source": "deeparrival.com",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU2w2RDB0RVFDZEhHdjlyeHdVdFE1NDRDcTVNTmJFclo4SDBfTjZvN1g5OVNRYWhXLTVjOFpYdVlJS3Rja2NzUGNDRmNrR3ZJSjR0ZVVHV2dHU3FVUXRxbzMxYktvemZwSTZqSDY0cWFCelRDV1FyWXBEMDd0SExIWE9sX3FJWllv?oc=5",
-        "date": "2026-11-25"
-      },
-      {
-        "title": "Vail Resorts recorta 135 millones de dólares: qué podrían notar los esquiadores",
-        "source": "Unofficial Networks",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVdrc0FadHRpbFFVTTZfQ1BIelo2by1iUmtuR0I5b2RXaFVHejBIemxYd1BWWXFVRkxYaTNKbFpQTkxJYzBJMGdLYmdpSnhtcUxlVWVTSUNtS3FYdjBnbEdCbmdJT0ZaXy1mbUQ1VDJEOEJmZ3ppOG1pV3dkMDgwTWt6WjVNZGg2Y3haMQ?oc=5",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Vail abre la góndola Eagle Bahn y suma Lionshead tras una tormenta que superó lo esperado",
-        "source": "Vail Daily",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0c2Q0tBdTJJdS1LOXBYZE9rUGJVNmdGMHQ4V2dyVEM5NjZWVUhmSTNSX3htV0t1NFF0TC1lelNPZHZ5NWlHVlFyWWxWSXN4c183VGdHOWQtdkRkYjNCRC14aXJ6cGhDQUdXbVloVndwbWJURVAwempISklFb3dheUhIbDZJQnBYMEZCbnctTGhxUFR1Z1F0UjNUTy01MUVlRjRNanlkemlGTFZYUmI0OENTRnN2OUpYNUE?oc=5",
-        "date": "2026-11-21"
-      }
-    ]
-  }
+ "updated": "2026-11-29T00:09:02Z",
+ "afd": {
+  "issued": "2026-11-28T18:10:00+00:00",
+  "office": "NWS Grand Junction",
+  "url": "https://forecast.weather.gov/product.php?site=GJT&issuedby=GJT&product=AFD&format=txt&version=1&glossary=0",
+  "bullets": [
+   "Hoy sábado sigue la nieve en los corredores de montaña, sobre todo al norte de la I-70, y se debilita entre las 5 y 6 PM; el NWS Vail Pass indica caminos con nieve compacta.",
+   "Hay rachas de viento de 35 a 45 mph y posibles ráfagas de nieve (snow squalls) con visibilidad casi nula, principalmente entre las 11 AM y las 2 PM.",
+   "El domingo llega una cresta de alta presión: tiempo seco y soleado, con solo chubascos aislados cerca de la División Continental; el lunes hay una probabilidad baja (~20%) de nieve ligera sin acumulación.",
+   "La próxima tormenta llegaría de martes en la noche a jueves con humedad de río atmosférico, pero apuntaría sobre todo al sur (San Juan); los modelos varían mucho en los totales y podría haber lluvia (40-50%) en zonas bajas."
+  ]
+ },
+ "nws": {
+  "issued": "2026-11-28T18:31:51+00:00",
+  "periods": [
+   {
+    "name": "Esta tarde",
+    "text": "Chubascos de nieve. Nublado, máxima cerca de 27. Viento del noroeste de 10 a 15 mph, con rachas de hasta 40 mph. Probabilidad de precipitación 80%. Acumulación de 1 a 3 pulgadas posible."
+   },
+   {
+    "name": "Esta noche",
+    "text": "Posibles chubascos de nieve antes de las 10 pm. Mayormente nublado, mínima cerca de 6. Viento del oesnoroeste de 0 a 15 mph, rachas de hasta 35 mph. Probabilidad de precipitación 40%. Menos de media pulgada de nieve."
+   },
+   {
+    "name": "Domingo",
+    "text": "Soleado, máxima cerca de 25. Viento del oesuroeste de 0 a 5 mph."
+   },
+   {
+    "name": "Domingo en la noche",
+    "text": "Mayormente despejado, mínima cerca de 16. Viento del sursuroeste de 5 a 10 mph."
+   },
+   {
+    "name": "Lunes",
+    "text": "Mayormente soleado, máxima cerca de 28. Viento del oesuroeste de 5 a 10 mph, rachas de hasta 25 mph."
+   },
+   {
+    "name": "Lunes en la noche",
+    "text": "Mayormente nublado, mínima cerca de 18."
+   },
+   {
+    "name": "Martes",
+    "text": "Parcialmente soleado, máxima cerca de 31."
+   },
+   {
+    "name": "Martes en la noche",
+    "text": "Mayormente nublado, mínima cerca de 18."
+   },
+   {
+    "name": "Miércoles",
+    "text": "Posibles chubascos de nieve después de las 11 am. Parcialmente soleado, máxima cerca de 31. Menos de media pulgada de nieve."
+   },
+   {
+    "name": "Miércoles en la noche",
+    "text": "Chubascos de nieve probables. Mayormente nublado, mínima cerca de 22. Acumulación de 1 a 2 pulgadas posible."
+   },
+   {
+    "name": "Jueves",
+    "text": "Posibles chubascos de nieve. Parcialmente soleado, máxima cerca de 27. Menos de media pulgada de nieve."
+   },
+   {
+    "name": "Jueves en la noche",
+    "text": "Pequeña probabilidad de chubascos de nieve antes de las 5 am. Parcialmente nublado, mínima cerca de 19."
+   },
+   {
+    "name": "Viernes",
+    "text": "Posibles chubascos de nieve después de las 11 am. Parcialmente soleado, máxima cerca de 28. Poca o nula acumulación."
+   },
+   {
+    "name": "Viernes en la noche",
+    "text": "Posibles chubascos de nieve. Mayormente nublado, mínima cerca de 16. Poca o nula acumulación."
+   }
+  ]
+ },
+ "discussion": {
+  "source": "OpenSnow · Vail Daily Snow",
+  "author": "Joel Gratz",
+  "date": "2026-11-27",
+  "headline": "Se acerca un sábado nevado",
+  "url": "https://opensnow.com/dailysnow/vail"
+ },
+ "news": {
+  "checked": "2026-11-28",
+  "signal": 0,
+  "announced_date": null,
+  "label": "Sin señales",
+  "summary": "Los Back Bowls siguen cerrados (0 de 55 pistas abiertas) y no hay anuncios ni reportes de trabajos de apertura; Vail abrió terreno nuevo en Lionshead, pero la nieve de hoy aún no cambia el panorama de los Bowls.",
+  "items": [
+   {
+    "title": "Vail Mountain abre terreno nuevo en Acción de Gracias",
+    "source": "Vail Daily",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRUM5ckhYTjRoUHI0NUxiTmtZZ0FSSlIteXByaFNaTmlhTE1tUm9NVmJvb3o2R0d6ZUlycEpFaVVKc2hUYVpZVkZrd09NR1JZb2poV21iRWZQa3FHdkJyYnVHYjFaQWlVYVVzWlRoMzZiUFo2eDc2dnZ2Sm56dVZ1TEliYXhFQQ?oc=5",
+    "date": "2026-11-26"
+   },
+   {
+    "title": "Vail ya abrió; Beaver Creek retrasa su apertura al 28 de noviembre",
+    "source": "deeparrival.com",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU2w2RDB0RVFDZEhHdjlyeHdVdFE1NDRDcTVNTmJFclo4SDBfTjZvN1g5OVNRYWhXLTVjOFpYdVlJS3Rja2NzUGNDRmNrR3ZJSjR0ZVVHV2dHU3FVUXRxbzMxYktvemZwSTZqSDY0cWFCelRDV1FyWXBEMDd0SExIWE9sX3FJWllv?oc=5",
+    "date": "2026-11-25"
+   },
+   {
+    "title": "Vail Resorts recorta 135 millones de dólares: qué podrían notar los esquiadores",
+    "source": "Unofficial Networks",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVdrc0FadHRpbFFVTTZfQ1BIelo2by1iUmtuR0I5b2RXaFVHejBIemxYd1BWWXFVRkxYaTNKbFpQTkxJYzBJMGdLYmdpSnhtcUxlVWVTSUNtS3FYdjBnbEdCbmdJT0ZaXy1mbUQ1VDJEOEJmZ3ppOG1pV3dkMDgwTWt6WjVNZGg2Y3haMQ?oc=5",
+    "date": "2026-11-24"
+   },
+   {
+    "title": "Vail abre la góndola Eagle Bahn y suma Lionshead tras una tormenta que superó lo esperado",
+    "source": "Vail Daily",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0c2Q0tBdTJJdS1LOXBYZE9rUGJVNmdGMHQ4V2dyVEM5NjZWVUhmSTNSX3htV0t1NFF0TC1lelNPZHZ5NWlHVlFyWWxWSXN4c183VGdHOWQtdkRkYjNCRC14aXJ6cGhDQUdXbVloVndwbWJURVAwempISklFb3dheUhIbDZJQnBYMEZCbnctTGhxUFR1Z1F0UjNUTy01MUVlRjRNanlkemlGTFZYUmI0OENTRnN2OUpYNUE?oc=5",
+    "date": "2026-11-21"
+   }
+  ]
+ }
 }
