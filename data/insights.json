@@ -1,74 +1,74 @@
 {
- "updated": "2026-11-30T00:12:57Z",
+ "updated": "2026-11-30T18:13:21Z",
  "afd": {
-  "issued": "2026-11-29T17:36:00+00:00",
+  "issued": "2026-11-30T05:36:00+00:00",
   "office": "NWS Grand Junction",
   "url": "https://forecast.weather.gov/product.php?site=GJT&issuedby=GJT&product=AFD&format=txt&version=1&glossary=0",
   "bullets": [
-   "La nieve ligera en la División Continental dejó impactos menores en la I-70 sobre Vail Pass; se mantuvo un aviso de clima invernal para esa zona durante la noche.",
-   "El domingo llega una cresta de alta presión con tiempo seco y fresco; el lunes sube la temperatura unos 5 grados y solo podría haber un chubasco aislado, casi sin acumulación.",
-   "Una baja profunda del Pacífico llega a California el martes con mucha humedad, pero los modelos ya la empujan más al sur, lo que limita la precipitación en el suroeste de Colorado.",
-   "Para el miércoles y jueves se esperan chubascos ligeros; la confianza es baja y se espera que los modelos se pongan de acuerdo hacia el lunes."
+   "Lunes y martes: tiempo mayormente seco y templado, con máximas unos 5 °F arriba de lo normal; a lo mucho unas ráfagas de nieve en los picos más altos del Park Range, casi sin acumulación.",
+   "Miércoles a jueves por la mañana: una baja cerrada cruza Arizona y Nuevo México y trae chubascos de nieve a la región, pero la mejor humedad queda muy al sur; los San Juan del suroeste son los favoritos.",
+   "La confianza en las cantidades de este sistema aún no es alta por diferencias entre modelos; la trayectoria de la baja lo cambia todo.",
+   "Del jueves por la tarde al viernes regresa el tiempo seco, y el patrón sigue activo con más perturbaciones el fin de semana y a inicios de la próxima semana."
   ]
  },
  "nws": {
-  "issued": "2026-11-29T18:32:02+00:00",
+  "issued": "2026-11-30T06:31:07+00:00",
   "periods": [
    {
-    "name": "Esta tarde",
-    "text": "Soleado, máxima cerca de 26. Viento del oeste de unas 5 mph."
-   },
-   {
-    "name": "Esta noche",
-    "text": "Mayormente despejado, mínima cerca de 15. Viento del oesuroeste de 5 a 10 mph."
+    "name": "Madrugada",
+    "text": "Mayormente despejado, mínima cerca de 15 °F. Viento del suroeste de unas 10 mph."
    },
    {
     "name": "Lunes",
-    "text": "Mayormente soleado, máxima cerca de 28. Viento del oeste de 5 a 10 mph, rachas de hasta 30 mph."
+    "text": "Mayormente soleado, máxima cerca de 27 °F. Viento del oesuroeste de 10 a 15 mph."
    },
    {
     "name": "Lunes en la noche",
-    "text": "Mayormente nublado, mínima cerca de 18. Viento del sursuroeste de 5 a 10 mph."
+    "text": "Mayormente nublado, mínima cerca de 18 °F. Viento del oesuroeste de unas 10 mph."
    },
    {
     "name": "Martes",
-    "text": "Parcialmente soleado, máxima cerca de 30. Viento del suroeste de unas 5 mph."
+    "text": "Parcialmente soleado, máxima cerca de 31 °F. Viento del suroeste de 5 a 10 mph."
    },
    {
     "name": "Martes en la noche",
-    "text": "Parcialmente nublado, mínima cerca de 18."
+    "text": "Parcialmente nublado, mínima cerca de 19 °F. Viento del sursuroeste de 5 a 10 mph."
    },
    {
     "name": "Miércoles",
-    "text": "Posibles chubascos de nieve después de las 5 pm. Parcialmente soleado, máxima cerca de 32. Posible acumulación de menos de 1 pulgada."
+    "text": "Posibles chubascos de nieve después de las 5 pm; parcialmente soleado, máxima cerca de 32 °F. Probabilidad de precipitación 50%. Poca o nula acumulación."
    },
    {
     "name": "Miércoles en la noche",
-    "text": "Posibles chubascos de nieve. Mayormente nublado, mínima cerca de 20. Posible acumulación de 1 a 2 pulgadas."
+    "text": "Chubascos de nieve probables. Mayormente nublado, mínima cerca de 23 °F. Posible acumulación de menos de media pulgada."
    },
    {
     "name": "Jueves",
-    "text": "Posibles chubascos de nieve antes de las 11 am. Parcialmente soleado, máxima cerca de 28. Poca o nula acumulación."
+    "text": "Posibles chubascos de nieve antes de las 11 am; parcialmente soleado, máxima cerca de 27 °F. Poca o nula acumulación."
    },
    {
     "name": "Jueves en la noche",
-    "text": "Parcialmente nublado, mínima cerca de 15."
+    "text": "Mayormente nublado, mínima cerca de 19 °F."
    },
    {
     "name": "Viernes",
-    "text": "Pequeña probabilidad de chubascos de nieve después de las 5 pm. Parcialmente soleado, máxima cerca de 30."
+    "text": "Parcialmente soleado, máxima cerca de 31 °F."
    },
    {
     "name": "Viernes en la noche",
-    "text": "Pequeña probabilidad de chubascos de nieve. Mayormente nublado, mínima cerca de 18."
+    "text": "Mayormente nublado, mínima cerca de 22 °F."
    },
    {
     "name": "Sábado",
-    "text": "Posibles chubascos de nieve. Parcialmente soleado, máxima cerca de 29. Poca o nula acumulación."
+    "text": "Chubascos de nieve después de las 11 am. Mayormente nublado, máxima cerca de 30 °F. Posible acumulación de alrededor de 1 pulgada."
    },
    {
     "name": "Sábado en la noche",
-    "text": "Posibles chubascos de nieve. Mayormente nublado, mínima cerca de 19. Posible acumulación de menos de media pulgada."
+    "text": "Chubascos de nieve. Mayormente nublado, mínima cerca de 18 °F. Posible acumulación de alrededor de 1 pulgada."
+   },
+   {
+    "name": "Domingo",
+    "text": "Posibles chubascos de nieve. Parcialmente soleado, máxima cerca de 24 °F. Posible acumulación de menos de media pulgada."
    }
   ]
  },
@@ -80,7 +80,7 @@
   "url": "https://opensnow.com/dailysnow/vail"
  },
  "news": {
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "signal": 0,
   "announced_date": null,
   "label": "Sin señales",
@@ -94,9 +94,15 @@
    },
    {
     "title": "Beaver Creek celebra su 47.º día de apertura",
-    "source": "VailDaily.com",
+    "source": "Vail Daily",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1adHBoV1M1SVc2ZmVrbThmUGdaOVNWRzUtbnJaOXFuN2FNZFRHY1duRmNteWtHUnRTUVFiVm5HMjVONjNKZHQ5amRXRFZiY2o2QmVqRkxiQ2g4dmtibjd3dFczVmhvN1V6UXFpRXNfLXRMbi02aWpUVDFiRlc?oc=5",
     "date": "2026-11-28"
+   },
+   {
+    "title": "Vail ya abrió; Beaver Creek mueve su apertura al 28 de noviembre",
+    "source": "Deep Arrival",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU2w2RDB0RVFDZEhHdjlyeHdVdFE1NDRDcTVNTmJFclo4SDBfTjZvN1g5OVNRYWhXLTVjOFpYdVlJS3Rja2NzUGNDRmNrR3ZJSjR0ZVVHV2dHU3FVUXRxbzMxYktvemZwSTZqSDY0cWFCelRDV1FyWXBEMDd0SExIWE9sX3FJWllv?oc=5",
+    "date": "2026-11-25"
    }
   ]
  }
