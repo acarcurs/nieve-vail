@@ -1,34 +1,30 @@
 {
- "updated": "2026-11-29T18:08:37Z",
+ "updated": "2026-11-30T00:12:57Z",
  "afd": {
-  "issued": "2026-11-29T05:09:00+00:00",
+  "issued": "2026-11-29T17:36:00+00:00",
   "office": "NWS Grand Junction",
   "url": "https://forecast.weather.gov/product.php?site=GJT&issuedby=GJT&product=AFD&format=txt&version=1&glossary=0",
   "bullets": [
-   "La nieve ligera sigue en la División Continental con impactos menores en la I-70 sobre Vail Pass; se mantuvo un aviso de clima invernal para esa zona durante la noche.",
-   "El domingo llega una cresta de alta presión: tiempo seco, fresco y soleado; el lunes sube la temperatura unos 5 grados y solo podría haber un chubasco aislado sin acumulación.",
-   "Una baja profunda del Pacífico entra a California el martes con mucha humedad, pero los modelos ya la empujan más al sur, lo que reduce la precipitación esperada en el sureste de Utah y el suroeste de Colorado.",
-   "Para Vail se esperan chubascos de nieve ligeros de miércoles a sábado; la confianza es baja y habrá que esperar a que los modelos se acuerden, quizá el lunes."
+   "La nieve ligera en la División Continental dejó impactos menores en la I-70 sobre Vail Pass; se mantuvo un aviso de clima invernal para esa zona durante la noche.",
+   "El domingo llega una cresta de alta presión con tiempo seco y fresco; el lunes sube la temperatura unos 5 grados y solo podría haber un chubasco aislado, casi sin acumulación.",
+   "Una baja profunda del Pacífico llega a California el martes con mucha humedad, pero los modelos ya la empujan más al sur, lo que limita la precipitación en el suroeste de Colorado.",
+   "Para el miércoles y jueves se esperan chubascos ligeros; la confianza es baja y se espera que los modelos se pongan de acuerdo hacia el lunes."
   ]
  },
  "nws": {
-  "issued": "2026-11-29T06:31:38+00:00",
+  "issued": "2026-11-29T18:32:02+00:00",
   "periods": [
    {
-    "name": "Esta madrugada",
-    "text": "Parcialmente nublado, mínima cerca de 7. Viento del oeste de 0 a 5 mph."
+    "name": "Esta tarde",
+    "text": "Soleado, máxima cerca de 26. Viento del oeste de unas 5 mph."
    },
    {
-    "name": "Domingo",
-    "text": "Mayormente soleado, máxima cerca de 26. Viento del oesuroeste de 0 a 5 mph."
-   },
-   {
-    "name": "Domingo en la noche",
+    "name": "Esta noche",
     "text": "Mayormente despejado, mínima cerca de 15. Viento del oesuroeste de 5 a 10 mph."
    },
    {
     "name": "Lunes",
-    "text": "Mayormente soleado, máxima cerca de 28. Viento del suroeste de 5 a 10 mph, rachas de hasta 30 mph."
+    "text": "Mayormente soleado, máxima cerca de 28. Viento del oeste de 5 a 10 mph, rachas de hasta 30 mph."
    },
    {
     "name": "Lunes en la noche",
@@ -36,39 +32,43 @@
    },
    {
     "name": "Martes",
-    "text": "Parcialmente soleado, máxima cerca de 30."
+    "text": "Parcialmente soleado, máxima cerca de 30. Viento del suroeste de unas 5 mph."
    },
    {
     "name": "Martes en la noche",
-    "text": "Mayormente nublado, mínima cerca de 18."
+    "text": "Parcialmente nublado, mínima cerca de 18."
    },
    {
     "name": "Miércoles",
-    "text": "Posibles chubascos de nieve después de las 11 am. Parcialmente soleado, máxima cerca de 31. Menos de 1 pulgada de nieve posible."
+    "text": "Posibles chubascos de nieve después de las 5 pm. Parcialmente soleado, máxima cerca de 32. Posible acumulación de menos de 1 pulgada."
    },
    {
     "name": "Miércoles en la noche",
-    "text": "Posibles chubascos de nieve. Mayormente nublado, mínima cerca de 21. Menos de 1 pulgada de nieve posible."
+    "text": "Posibles chubascos de nieve. Mayormente nublado, mínima cerca de 20. Posible acumulación de 1 a 2 pulgadas."
    },
    {
     "name": "Jueves",
-    "text": "Pequeña probabilidad de chubascos de nieve. Parcialmente soleado, máxima cerca de 27."
+    "text": "Posibles chubascos de nieve antes de las 11 am. Parcialmente soleado, máxima cerca de 28. Poca o nula acumulación."
    },
    {
     "name": "Jueves en la noche",
-    "text": "Pequeña probabilidad de chubascos de nieve. Mayormente nublado, mínima cerca de 17."
+    "text": "Parcialmente nublado, mínima cerca de 15."
    },
    {
     "name": "Viernes",
-    "text": "Posibles chubascos de nieve. Parcialmente soleado, máxima cerca de 28."
+    "text": "Pequeña probabilidad de chubascos de nieve después de las 5 pm. Parcialmente soleado, máxima cerca de 30."
    },
    {
     "name": "Viernes en la noche",
-    "text": "Posibles chubascos de nieve. Mayormente nublado, mínima cerca de 18."
+    "text": "Pequeña probabilidad de chubascos de nieve. Mayormente nublado, mínima cerca de 18."
    },
    {
     "name": "Sábado",
-    "text": "Posibles chubascos de nieve. Parcialmente soleado, máxima cerca de 28."
+    "text": "Posibles chubascos de nieve. Parcialmente soleado, máxima cerca de 29. Poca o nula acumulación."
+   },
+   {
+    "name": "Sábado en la noche",
+    "text": "Posibles chubascos de nieve. Mayormente nublado, mínima cerca de 19. Posible acumulación de menos de media pulgada."
    }
   ]
  },
@@ -84,7 +84,7 @@
   "signal": 0,
   "announced_date": null,
   "label": "Sin señales",
-  "summary": "Los Back Bowls siguen cerrados (0 de 55 pistas abiertas) y no hay anuncios ni reportes de trabajos de apertura en las últimas noticias; Vail solo ha abierto terreno nuevo en Lionshead.",
+  "summary": "Los Back Bowls siguen cerrados (0 de 55 pistas abiertas) y no hay anuncios ni reportes de trabajos de apertura; Vail solo abrió terreno nuevo en Acción de Gracias.",
   "items": [
    {
     "title": "Vail Mountain abre terreno nuevo en Acción de Gracias",
