@@ -1,90 +1,90 @@
 {
- "updated": "2026-12-01T00:10:25Z",
+ "updated": "2026-12-01T18:15:00Z",
  "afd": {
-  "issued": "2026-11-30T23:34:00+00:00",
+  "issued": "2026-12-01T11:21:00+00:00",
   "office": "NWS Grand Junction",
   "url": "https://forecast.weather.gov/product.php?site=GJT&issuedby=GJT&product=AFD&format=txt&version=1&glossary=0",
   "bullets": [
-   "Lunes y martes: tiempo mayormente seco y templado, con temperaturas arriba de lo normal; a lo mucho unas ráfagas ligeras en el Park Range, casi sin acumulación.",
-   "Del miércoles por la tarde al jueves por la mañana: una baja cerrada sobre el sur de California trae nieve a la región, pero la mejor humedad queda al sur de I-70; los San Juan del suroeste son los favoritos.",
-   "Las cantidades siguen inciertas: los modelos no coinciden en la trayectoria de la baja, y eso decidirá cuánto se acumula.",
-   "Del jueves por la tarde regresa el aire seco del norte; el fin de semana y el inicio de la próxima semana siguen activos con más sistemas, aún sin detalles claros."
+   "Hoy martes sigue mayormente seco y templado, de 5 a 10 °F arriba de lo normal, con nubes altas.",
+   "Del miércoles en la mañana al jueves en la tarde llega una baja cerrada: la mejor nieve queda al sur de I-70 (San Juan del suroeste, 5 a 10 pulgadas), y en las montañas del centro de Colorado se esperan de 2 a 5 pulgadas.",
+   "El paso de Vail Pass podría tener tránsito afectado por nieve hasta el jueves en la mañana; el jueves en la tarde regresa el aire seco del norte.",
+   "El viernes entra otro sistema del noroeste, más frío; el fin de semana sigue inestable, pero los detalles son inciertos."
   ]
  },
  "nws": {
-  "issued": "2026-11-30T22:51:44+00:00",
+  "issued": "2026-12-01T11:11:35+00:00",
   "periods": [
    {
-    "name": "Esta tarde",
-    "text": "Mayormente nublado, máxima cerca de 27 °F. Viento del oeste de unas 5 mph, con ráfagas de hasta 20 mph."
-   },
-   {
-    "name": "Esta noche",
-    "text": "Mayormente nublado, mínima cerca de 18 °F. Viento del sursuroeste de unas 5 mph."
+    "name": "Esta madrugada",
+    "text": "Mayormente nublado, mínima cerca de 18 °F. Viento del sursuroeste de unos 10 mph."
    },
    {
     "name": "Martes",
-    "text": "Parcialmente soleado, máxima cerca de 31 °F. Viento del suroeste de 0 a 5 mph, con ráfagas de hasta 20 mph."
+    "text": "Mayormente soleado, máxima cerca de 32 °F. Viento del sursuroeste de 5 a 10 mph."
    },
    {
     "name": "Martes en la noche",
-    "text": "Parcialmente nublado, mínima cerca de 19 °F. Viento del sursureste de 5 a 10 mph."
+    "text": "Parcialmente nublado, mínima cerca de 19 °F. Viento del sur de unos 10 mph."
    },
    {
     "name": "Miércoles",
-    "text": "Chubascos de nieve después de las 11 am; parcialmente soleado, máxima cerca de 33 °F. Probabilidad de precipitación 80%. Posible acumulación de menos de 1 pulgada."
+    "text": "Probables chubascos de nieve después de las 11 am; parcialmente soleado, máxima cerca de 33 °F. Viento del sursuroeste de 5 a 10 mph. Probabilidad de precipitación 70%. Posible acumulación de menos de 1 pulgada."
    },
    {
     "name": "Miércoles en la noche",
-    "text": "Chubascos de nieve. Mayormente nublado, mínima cerca de 23 °F. Probabilidad de precipitación 80%. Posible acumulación de 1 a 2 pulgadas."
+    "text": "Chubascos de nieve. Mayormente nublado, mínima cerca de 22 °F. Viento del oeste de 0 a 5 mph. Probabilidad de precipitación 90%. Posible acumulación de 1 a 3 pulgadas."
    },
    {
     "name": "Jueves",
-    "text": "Posibles chubascos de nieve antes de las 11 am; parcialmente soleado, máxima cerca de 28 °F. Poca o nula acumulación."
+    "text": "Posibles chubascos de nieve antes de las 11 am; parcialmente soleado, máxima cerca de 26 °F. Probabilidad de precipitación 40%. Posible acumulación de menos de media pulgada."
    },
    {
     "name": "Jueves en la noche",
-    "text": "Parcialmente nublado, mínima cerca de 16 °F."
+    "text": "Mayormente nublado, mínima cerca de 18 °F."
    },
    {
     "name": "Viernes",
-    "text": "Parcialmente soleado, máxima cerca de 31 °F."
+    "text": "Pocas probabilidades de chubascos de nieve después de las 5 pm. Mayormente nublado, máxima cerca de 30 °F."
    },
    {
     "name": "Viernes en la noche",
-    "text": "Mayormente nublado, mínima cerca de 20 °F."
+    "text": "Posibles chubascos de nieve. Mayormente nublado, mínima cerca de 20 °F."
    },
    {
     "name": "Sábado",
-    "text": "Chubascos de nieve después de las 11 am. Mayormente nublado, máxima cerca de 30 °F. Posible acumulación de menos de 1 pulgada."
+    "text": "Chubascos de nieve. Mayormente nublado, máxima cerca de 26 °F. Posible acumulación de 1 a 3 pulgadas."
    },
    {
     "name": "Sábado en la noche",
-    "text": "Chubascos de nieve. Mayormente nublado, mínima cerca de 17 °F. Posible acumulación de 1 a 2 pulgadas."
+    "text": "Chubascos de nieve. Nublado, mínima cerca de 14 °F. Posible acumulación de 1 a 3 pulgadas."
    },
    {
     "name": "Domingo",
-    "text": "Posibles chubascos de nieve. Mayormente nublado, máxima cerca de 23 °F. Poca o nula acumulación."
+    "text": "Posibles chubascos de nieve antes de las 5 pm. Mayormente nublado, máxima cerca de 20 °F. Posible acumulación de menos de media pulgada."
    },
    {
     "name": "Domingo en la noche",
-    "text": "Pocas probabilidades de chubascos de nieve antes de las 11 pm. Mayormente nublado, mínima cerca de 12 °F."
+    "text": "Parcialmente nublado, mínima cerca de 6 °F."
+   },
+   {
+    "name": "Lunes",
+    "text": "Posibles chubascos de nieve después de las 5 pm. Mayormente soleado, máxima cerca de 22 °F."
    }
   ]
  },
  "discussion": {
   "source": "OpenSnow · Vail Daily Snow",
   "author": "Joel Gratz",
-  "date": "2026-11-29",
-  "headline": "Recuento de la tormenta y vistazo a lo que viene",
+  "date": "2026-11-30",
+  "headline": "Siguiendo dos tormentas",
   "url": "https://opensnow.com/dailysnow/vail"
  },
  "news": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "signal": 0,
   "announced_date": null,
   "label": "Sin señales",
-  "summary": "Los Back Bowls siguen cerrados (0 de 55 pistas abiertas) y no hay anuncios ni reportes de trabajos de apertura; Vail solo abrió terreno nuevo en Acción de Gracias.",
+  "summary": "Los Back Bowls siguen cerrados (0 de 55 pistas abiertas) y no hay anuncios oficiales ni reportes de trabajos de apertura; el pronóstico trae algo de nieve miércoles y jueves.",
   "items": [
    {
     "title": "Vail Mountain abre terreno nuevo en Acción de Gracias",
