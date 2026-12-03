@@ -1,0 +1,39 @@
+name: Reloj
+
+# GitHub se salta casi todas las corridas programadas (cron) de "Actualizar datos".
+# Este flujo hace de reloj: lanza "Actualizar datos" cada 30 min durante ~5.5 h
+# y al terminar se vuelve a lanzar a sí mismo. El cron de aquí solo lo revive si se cae.
+# Para apagarlo: Actions → Reloj → "Disable workflow".
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "11 */2 * * *"
+  push:
+    branches: [main]
+    paths: [".github/workflows/reloj.yml"]
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: reloj
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Actualizar cada 30 min
+        run: |
+          for i in $(seq 1 11); do
+            gh workflow run update.yml --ref main || echo "no se pudo lanzar ($i)"
+            sleep 1800
+          done
+      - name: Volver a empezar
+        if: always()
+        run: gh workflow run reloj.yml --ref main

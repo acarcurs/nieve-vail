@@ -2,7 +2,7 @@ name: Actualizar datos
 
 on:
   schedule:
-    - cron: "17,47 * * * *"       # cada 30 min: GitHub se salta corridas, así que se intenta seguido
+    - cron: "17,47 * * * *"       # respaldo: el flujo "Reloj" la lanza cada 30 min porque GitHub se salta corridas
                                   # y solo se guarda si hubo cambios reales (o pasaron 3 h)
   push:
     branches: [main]
