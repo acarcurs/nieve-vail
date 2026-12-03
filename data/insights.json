@@ -1,62 +1,58 @@
 {
- "updated": "2026-12-02T18:14:54Z",
+ "updated": "2026-12-03T00:14:32Z",
  "afd": {
-  "issued": "2026-12-02T05:52:00+00:00",
+  "issued": "2026-12-02T18:00:00+00:00",
   "office": "NWS Grand Junction",
   "url": "https://forecast.weather.gov/product.php?site=GJT&issuedby=GJT&product=AFD&format=txt&version=1&glossary=0",
   "bullets": [
-   "La nieve en montaña y la lluvia en valles regresan este miércoles en la mañana y duran hasta el jueves en la tarde; lo mejor queda al sur de I-70 (San Juan del suroeste, 5 a 10 pulgadas con aviso de clima invernal).",
-   "En las montañas del centro de Colorado se esperan 2 a 4 pulgadas, con poca confianza en los totales; las sierras Gore y Elk podrían recibir algo más.",
-   "El jueves temprano la nieve puede seguir sobre Vail Pass (I-70), con 1 a 2 pulgadas adicionales y afectaciones en los pasos de montaña.",
+   "Nieve en montaña del miércoles en la mañana al jueves en la tarde; lo mejor queda en las San Juan del suroeste, con 5 a 10 pulgadas y aviso de clima invernal.",
+   "En las montañas del centro se esperan 2 a 4 pulgadas, con poca confianza en los totales; las sierras Gore y Elk podrían recibir un poco más.",
+   "El jueves temprano son posibles 1 a 2 pulgadas adicionales en la zona de Vail Pass (I-70), con afectaciones en los pasos de montaña.",
    "Tras una breve pausa, otra baja llega el viernes tarde y el fin de semana, con nieve más extendida; el patrón sigue activo la próxima semana, aunque con incertidumbre."
   ]
  },
  "nws": {
-  "issued": "2026-12-02T07:56:16+00:00",
+  "issued": "2026-12-02T16:57:22+00:00",
   "periods": [
    {
-    "name": "Madrugada",
-    "text": "Mayormente nublado, mínima cerca de 21 °F. Viento del sursureste de unas 10 mph."
+    "name": "Hoy",
+    "text": "Posibles chubascos de nieve después de las 2 pm. Mayormente nublado, máxima cerca de 32 °F. Viento del sureste de 0 a 5 mph. Probabilidad de precipitación 40%. Posible acumulación de 1 a 2 pulgadas."
    },
    {
-    "name": "Miércoles",
-    "text": "Posibles chubascos de nieve después del mediodía. Mayormente nublado, máxima cerca de 33 °F. Viento del sureste de 5 a 10 mph. Probabilidad de precipitación 50%. Posible acumulación de 1 a 3 pulgadas."
-   },
-   {
-    "name": "Miércoles en la noche",
-    "text": "Chubascos de nieve. Mayormente nublado, mínima cerca de 23 °F. Viento del nornoroeste de 5 a 10 mph. Probabilidad de precipitación 80%. Posible acumulación de 4 a 8 pulgadas."
+    "name": "Esta noche",
+    "text": "Chubascos de nieve. Mayormente nublado, mínima cerca de 24 °F. Viento del nornoroeste de 0 a 5 mph. Probabilidad de precipitación 90%. Posible acumulación de 3 a 7 pulgadas."
    },
    {
     "name": "Jueves",
-    "text": "Posibles chubascos de nieve antes de las 11 am; después mayormente nublado, máxima cerca de 25 °F. Viento del oestenoroeste de 5 a 10 mph. Probabilidad de precipitación 50%. Posible acumulación de alrededor de una pulgada."
+    "text": "Posibles chubascos de nieve. Parcialmente soleado, máxima cerca de 25 °F. Viento del oestenoroeste de unas 5 mph. Probabilidad de precipitación 50%. Posible acumulación de menos de una pulgada."
    },
    {
     "name": "Jueves en la noche",
-    "text": "Mayormente nublado, mínima cerca de 18 °F. Viento del sursuroeste de unas 5 mph."
+    "text": "Mayormente nublado, mínima cerca de 19 °F. Viento del sur de unas 5 mph."
    },
    {
     "name": "Viernes",
-    "text": "Pocas probabilidades de chubascos de nieve después de las 11 am. Parcialmente soleado, máxima cerca de 29 °F. Probabilidad de precipitación 20%."
+    "text": "Pocas probabilidades de chubascos de nieve después de las 5 pm. Mayormente nublado, máxima cerca de 28 °F. Viento del sursuroeste de 0 a 5 mph. Probabilidad de precipitación 20%."
    },
    {
     "name": "Viernes en la noche",
-    "text": "Posibles chubascos de nieve. Mayormente nublado, mínima cerca de 16 °F. Posible acumulación de menos de media pulgada."
+    "text": "Posibles chubascos de nieve. Mayormente nublado, mínima cerca de 16 °F. Probabilidad de precipitación 50%. Posible acumulación de menos de una pulgada."
    },
    {
     "name": "Sábado",
-    "text": "Chubascos de nieve. Mayormente nublado, máxima cerca de 22 °F. Posible acumulación de 3 a 5 pulgadas."
+    "text": "Chubascos de nieve. Mayormente nublado, máxima cerca de 21 °F. Posible acumulación de 2 a 4 pulgadas."
    },
    {
     "name": "Sábado en la noche",
-    "text": "Chubascos de nieve. Nublado, mínima cerca de 10 °F. Posible acumulación de 2 a 4 pulgadas."
+    "text": "Chubascos de nieve. Nublado, mínima cerca de 10 °F. Posible acumulación de 1 a 3 pulgadas."
    },
    {
     "name": "Domingo",
-    "text": "Posibles chubascos de nieve antes de las 5 pm. Parcialmente soleado, máxima cerca de 17 °F. Posible acumulación de menos de media pulgada."
+    "text": "Posibles chubascos de nieve antes de las 5 pm. Mayormente nublado, máxima cerca de 16 °F. Posible acumulación de menos de media pulgada."
    },
    {
     "name": "Domingo en la noche",
-    "text": "Parcialmente nublado, mínima cerca de 6 °F."
+    "text": "Parcialmente nublado, mínima cerca de 5 °F."
    },
    {
     "name": "Lunes",
@@ -64,11 +60,15 @@
    },
    {
     "name": "Lunes en la noche",
-    "text": "Parcialmente nublado, mínima cerca de 5 °F."
+    "text": "Parcialmente nublado, mínima cerca de 4 °F."
    },
    {
     "name": "Martes",
-    "text": "Mayormente soleado, máxima cerca de 19 °F."
+    "text": "Mayormente soleado, máxima cerca de 20 °F."
+   },
+   {
+    "name": "Martes en la noche",
+    "text": "Parcialmente nublado, mínima cerca de 2 °F."
    }
   ]
  },
@@ -93,6 +93,18 @@
     "date": "2026-12-01"
    },
    {
+    "title": "Denver sigue esperando nieve; dos tormentas podrían cambiarlo",
+    "source": "Colorado Public Radio",
+    "url": "https://www.cpr.org/2026/12/02/snow-storm-across-colorado/",
+    "date": "2026-12-02"
+   },
+   {
+    "title": "Se espera más nieve esta semana, una esperanza para los centros de esquí de Colorado en apuros",
+    "source": "Colorado Public Radio",
+    "url": "https://www.cpr.org/2026/12/01/snow-expected-colorado-ski-resorts/",
+    "date": "2026-12-01"
+   },
+   {
     "title": "La primera tormenta de Colorado favorece al sur, con hasta 10 pulgadas en Wolf Creek",
     "source": "SnowBrains",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSmFWY2ctcU1DMG1YSmhqaldWMlJPOHg3S29iQXlrLVdOc19pbVRaMWtKN2NXcXVhbTdVSTN2d3BvUkpIN2hJeHRxTGJ0eF9vb0VLMTJ1RmVEWWd6NDR0QlJfN0ZucndKZTZrUURCczN5NTEyNFlFT0gya1d6aExxU3U0czlGTlhqd2Jnc0JPdFNYV05CQmdxUGdNYUY2dFNfOWh5dFA0d3AyempPRTJFekUxMGw4QQ?oc=5",
@@ -103,12 +115,6 @@
     "source": "Vail Daily",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRUM5ckhYTjRoUHI0NUxiTmtZZ0FSSlIteXByaFNaTmlhTE1tUm9NVmJvb3o2R0d6ZUlycEpFaVVKc2hUYVpZVkZrd09NR1JZb2poV21iRWZQa3FHdkJyYnVHYjFaQWlVYVVzWlRoMzZiUFo2eDc2dnZ2Sm56dVZ1TEliYXhFQQ?oc=5",
     "date": "2026-11-26"
-   },
-   {
-    "title": "Beaver Creek celebra su 47.º día de apertura",
-    "source": "Vail Daily",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1adHBoV1M1SVc2ZmVrbThmUGdaOVNWRzUtbnJaOXFuN2FNZFRHY1duRmNteWtHUnRTUVFiVm5HMjVONjNKZHQ5amRXRFZiY2o2QmVqRkxiQ2g4dmtibjd3dFczVmhvN1V6UXFpRXNfLXRMbi02aWpUVDFiRlc?oc=5",
-    "date": "2026-11-28"
    }
   ]
  }
