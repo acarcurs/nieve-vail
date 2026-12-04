@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-03T18:14:50Z",
+ "updated": "2026-12-04T00:13:34Z",
  "afd": {
-  "issued": "2026-12-03T17:43:00+00:00",
+  "issued": "2026-12-03T23:52:00+00:00",
   "office": "NWS Grand Junction",
   "url": "https://forecast.weather.gov/product.php?site=GJT&issuedby=GJT&product=AFD&format=txt&version=1&glossary=0",
   "bullets": [
-   "Nieve en montaña hasta el jueves en la mañana, sobre todo en las zonas altas del centro, con 4 a 8 pulgadas previstas en las sierras Gore y Elk; por la tarde mejora.",
-   "De viernes a domingo en la mañana llega una tormenta mucho más fría; lo más fuerte entre viernes en la noche y sábado, con posibles turbonadas de nieve.",
-   "Alta confianza en el horario del fin de semana, pero baja en las cantidades; las San Juans parecen las más favorecidas.",
-   "La próxima semana será mucho más fría y posiblemente inestable, con baja confianza porque los modelos difieren mucho."
+   "El viernes llega una tormenta fría, antes de lo previsto: el frente cruza de oeste a este entre la tarde y la noche, con probables turbonadas de nieve.",
+   "Avanza rápido, lo que limitará los acumulados; por ahora no hay avisos invernales. En la noche seguirán los chubascos hacia el sábado.",
+   "El sábado en la noche el sistema se va al este, aunque probablemente queden nevadas ligeras en las montañas; las temperaturas bajan a valores cercanos a lo normal.",
+   "La próxima semana sigue inestable, con un sistema al inicio y otro al final que no parecen grandes; los modelos difieren mucho en tiempos y trayectorias."
   ]
  },
  "nws": {
-  "issued": "2026-12-03T15:31:46+00:00",
+  "issued": "2026-12-03T22:46:39+00:00",
   "periods": [
    {
-    "name": "Hoy",
-    "text": "Posibles chubascos de nieve antes de las 4 pm; después, niebla en bancos y ligera posibilidad de chubascos de nieve. Nublado, máxima cerca de 26 °F. Viento del oestenoroeste de unas 5 mph. Probabilidad de precipitación 50%. Posible acumulación de menos de una pulgada."
+    "name": "Esta tarde",
+    "text": "Niebla en bancos y chubascos de nieve aislados. Nublado, máxima cerca de 26 °F. Viento del oestenoroeste de unas 5 mph. Probabilidad de precipitación 20%."
    },
    {
     "name": "Esta noche",
-    "text": "Ligera posibilidad de chubascos de nieve antes de las 7 pm. Mayormente nublado, mínima cerca de 19 °F. Viento del oestesuroeste de 0 a 5 mph. Probabilidad de precipitación 20%."
+    "text": "Chubascos de nieve aislados antes de las 7 pm. Mayormente nublado, mínima cerca de 19 °F. Viento del oestesuroeste de 0 a 5 mph. Probabilidad de precipitación 20%."
    },
    {
     "name": "Viernes",
@@ -40,15 +40,15 @@
    },
    {
     "name": "Domingo",
-    "text": "Posibles chubascos de nieve antes de las 11 am; después mayormente nublado, máxima cerca de 16 °F. Posible acumulación de menos de media pulgada."
+    "text": "Posibles chubascos de nieve antes de las 11 am; después mayormente nublado, máxima cerca de 20 °F. Posible acumulación de menos de media pulgada."
    },
    {
     "name": "Domingo en la noche",
-    "text": "Mayormente nublado, mínima cerca de 3 °F."
+    "text": "Parcialmente nublado, mínima cerca de 4 °F."
    },
    {
     "name": "Lunes",
-    "text": "Mayormente soleado, máxima cerca de 20 °F."
+    "text": "Mayormente soleado, máxima cerca de 19 °F."
    },
    {
     "name": "Lunes en la noche",
@@ -64,7 +64,7 @@
    },
    {
     "name": "Miércoles",
-    "text": "Mayormente soleado; posibles chubascos de nieve después de las 5 pm. Máxima cerca de 17 °F."
+    "text": "Posibles chubascos de nieve después de las 11 am. Mayormente soleado, máxima cerca de 17 °F. Se espera poca o nula acumulación."
    },
    {
     "name": "Miércoles en la noche",
