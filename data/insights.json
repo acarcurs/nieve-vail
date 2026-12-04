@@ -1,46 +1,38 @@
 {
- "updated": "2026-12-04T00:13:34Z",
+ "updated": "2026-12-04T18:14:40Z",
  "afd": {
-  "issued": "2026-12-03T23:52:00+00:00",
+  "issued": "2026-12-04T17:35:00+00:00",
   "office": "NWS Grand Junction",
   "url": "https://forecast.weather.gov/product.php?site=GJT&issuedby=GJT&product=AFD&format=txt&version=1&glossary=0",
   "bullets": [
-   "El viernes llega una tormenta fría, antes de lo previsto: el frente cruza de oeste a este entre la tarde y la noche, con probables turbonadas de nieve.",
-   "Avanza rápido, lo que limitará los acumulados; por ahora no hay avisos invernales. En la noche seguirán los chubascos hacia el sábado.",
-   "El sábado en la noche el sistema se va al este, aunque probablemente queden nevadas ligeras en las montañas; las temperaturas bajan a valores cercanos a lo normal.",
-   "La próxima semana sigue inestable, con un sistema al inicio y otro al final que no parecen grandes; los modelos difieren mucho en tiempos y trayectorias."
+   "Viernes y sábado: los modelos se mantienen firmes en nieve acumulable en las montañas; en la tarde de hoy entra un frente frío con posibles turbonadas de nieve en el centro y suroeste de Colorado.",
+   "En las zonas altas fuera de los avisos se esperan de 1 a 4 pulgadas; los avisos de 4 a 10 pulgadas son para el sur de las San Juan y el este de las Uintas, no para el área de Vail.",
+   "Tras el frente baja la temperatura de 5 a 10 grados °F y el fin de semana queda en valores normales o algo por debajo.",
+   "La próxima semana será fría y mayormente seca, quizá con chubascos ligeros en la Divisoria Continental; a media o fines de semana podría volver la inestabilidad, aunque con incertidumbre."
   ]
  },
  "nws": {
-  "issued": "2026-12-03T22:46:39+00:00",
+  "issued": "2026-12-04T14:46:49+00:00",
   "periods": [
    {
-    "name": "Esta tarde",
-    "text": "Niebla en bancos y chubascos de nieve aislados. Nublado, máxima cerca de 26 °F. Viento del oestenoroeste de unas 5 mph. Probabilidad de precipitación 20%."
+    "name": "Hoy",
+    "text": "Ligera posibilidad de chubascos de nieve entre las 11 am y el mediodía. Parcialmente soleado, máxima cerca de 28 °F. Viento del sursuroeste de unas 5 mph. Probabilidad de precipitación 20%."
    },
    {
     "name": "Esta noche",
-    "text": "Chubascos de nieve aislados antes de las 7 pm. Mayormente nublado, mínima cerca de 19 °F. Viento del oestesuroeste de 0 a 5 mph. Probabilidad de precipitación 20%."
-   },
-   {
-    "name": "Viernes",
-    "text": "Ligera posibilidad de chubascos de nieve después de las 5 pm. Parcialmente soleado, máxima cerca de 28 °F. Viento del suroeste de 0 a 5 mph. Probabilidad de precipitación 20%."
-   },
-   {
-    "name": "Viernes en la noche",
-    "text": "Posibles chubascos de nieve. Mayormente nublado, mínima cerca de 16 °F. Viento del sureste de 5 a 10 mph, con rachas de hasta 25 mph. Probabilidad de precipitación 40%. Posible acumulación de menos de una pulgada."
+    "text": "Chubascos de nieve después de las 10 pm. Parcialmente nublado, mínima cerca de 16 °F. Viento del sursureste de 10 a 15 mph. Probabilidad de precipitación 80%. Posible acumulación de 1 a 2 pulgadas."
    },
    {
     "name": "Sábado",
-    "text": "Chubascos de nieve. Mayormente nublado, máxima cerca de 20 °F. Viento del sursuroeste de unas 5 mph. Probabilidad de precipitación 80%. Posible acumulación de 2 a 4 pulgadas."
+    "text": "Chubascos de nieve. Mayormente nublado, máxima cerca de 19 °F. Viento del oestesuroeste de 5 a 10 mph. Probabilidad de precipitación 80%. Posible acumulación de 1 a 3 pulgadas."
    },
    {
     "name": "Sábado en la noche",
-    "text": "Chubascos de nieve. Mayormente nublado, mínima cerca de 10 °F. Probabilidad de precipitación 80%. Posible acumulación de 1 a 3 pulgadas."
+    "text": "Chubascos de nieve. Mayormente nublado, mínima cerca de 13 °F. Viento del oestenoroeste de unas 5 mph. Probabilidad de precipitación 100%. Posible acumulación de 1 a 2 pulgadas."
    },
    {
     "name": "Domingo",
-    "text": "Posibles chubascos de nieve antes de las 11 am; después mayormente nublado, máxima cerca de 20 °F. Posible acumulación de menos de media pulgada."
+    "text": "Chubascos de nieve probables antes de las 5 pm. Mayormente nublado, máxima cerca de 15 °F. Viento del oeste de 0 a 5 mph. Probabilidad de precipitación 60%. Posible acumulación de menos de una pulgada."
    },
    {
     "name": "Domingo en la noche",
@@ -52,35 +44,43 @@
    },
    {
     "name": "Lunes en la noche",
-    "text": "Parcialmente nublado, mínima cerca de 4 °F."
+    "text": "Parcialmente nublado, mínima cerca de 7 °F."
    },
    {
     "name": "Martes",
-    "text": "Mayormente soleado, máxima cerca de 17 °F."
+    "text": "Mayormente soleado, máxima cerca de 22 °F."
    },
    {
     "name": "Martes en la noche",
-    "text": "Parcialmente nublado, mínima cerca de 0 °F."
+    "text": "Parcialmente nublado, mínima cerca de 4 °F."
    },
    {
     "name": "Miércoles",
-    "text": "Posibles chubascos de nieve después de las 11 am. Mayormente soleado, máxima cerca de 17 °F. Se espera poca o nula acumulación."
+    "text": "Posibles chubascos de nieve después de las 5 pm. Mayormente soleado, máxima cerca de 22 °F."
    },
    {
     "name": "Miércoles en la noche",
-    "text": "Posibles chubascos de nieve antes de las 5 am. Mayormente nublado, mínima cerca de 8 °F."
+    "text": "Posibles chubascos de nieve antes de las 5 am. Mayormente nublado, mínima cerca de 11 °F."
+   },
+   {
+    "name": "Jueves",
+    "text": "Mayormente soleado, máxima cerca de 24 °F."
+   },
+   {
+    "name": "Jueves en la noche",
+    "text": "Posibles chubascos de nieve después de las 11 pm. Parcialmente nublado, mínima cerca de 13 °F. Se espera poca o nula acumulación."
    }
   ]
  },
  "discussion": {
   "source": "OpenSnow · Vail Daily Snow",
   "author": "Joel Gratz",
-  "date": "2026-12-02",
-  "headline": "Dos tormentas",
+  "date": "2026-12-04",
+  "headline": "Una tormenta de fin de semana",
   "url": "https://opensnow.com/dailysnow/vail"
  },
  "news": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-04",
   "signal": 0,
   "announced_date": null,
   "label": "Sin señales",
