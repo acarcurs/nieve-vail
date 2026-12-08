@@ -1,121 +1,121 @@
 {
- "updated": "2026-12-05T00:13:55Z",
- "afd": {
-  "issued": "2026-12-04T18:40:00+00:00",
-  "office": "NWS Grand Junction",
-  "url": "https://forecast.weather.gov/product.php?site=GJT&issuedby=GJT&product=AFD&format=txt&version=1&glossary=0",
-  "bullets": [
-   "Viernes y sábado: los modelos mantienen nieve acumulable en las montañas; un frente frío puede generar turbonadas de nieve esta tarde y al inicio de la noche.",
-   "En las zonas altas fuera de los avisos se esperan de 1 a 4 pulgadas; los avisos de 4 a 10 pulgadas (hasta las 5 am del domingo) son para el este de las Uintas y el sur de las San Juan, no para el área de Vail.",
-   "Tras el frente la temperatura baja de 5 a 10 °F y el fin de semana y los días siguientes quedan en valores normales o algo por debajo.",
-   "La próxima semana inicia fría y mayormente seca, quizá con chubascos de nieve en la Divisoria Continental; a media o fines de semana podría volver la inestabilidad, con incertidumbre."
-  ]
- },
- "nws": {
-  "issued": "2026-12-04T21:53:07+00:00",
-  "periods": [
-   {
-    "name": "Hoy en la tarde",
-    "text": "Mayormente soleado, máxima cerca de 29 °F. Viento del sur de unas 5 mph."
-   },
-   {
-    "name": "Esta noche",
-    "text": "Chubascos de nieve probables después de medianoche. Parcialmente nublado, mínima cerca de 15 °F. Viento del sursureste de 0 a 15 mph, con rachas de hasta 30 mph. Probabilidad de precipitación 70%. Posible acumulación de 2 a 4 pulgadas."
-   },
-   {
-    "name": "Sábado",
-    "text": "Chubascos de nieve probables. Mayormente nublado, máxima cerca de 22 °F. Viento del oestesuroeste de 0 a 5 mph. Probabilidad de precipitación 70%. Posible acumulación de 2 a 4 pulgadas."
-   },
-   {
-    "name": "Sábado en la noche",
-    "text": "Chubascos de nieve. Mayormente nublado, mínima cerca de 11 °F. Viento del oestenoroeste de unas 5 mph. Probabilidad de precipitación 90%. Posible acumulación de 1 a 3 pulgadas."
-   },
-   {
-    "name": "Domingo",
-    "text": "Posibles chubascos de nieve antes de las 11 am, después mayormente nublado. Máxima cerca de 18 °F. Viento del oeste de 0 a 5 mph. Probabilidad de precipitación 40%. Posible acumulación de menos de media pulgada."
-   },
-   {
-    "name": "Domingo en la noche",
-    "text": "Parcialmente nublado, mínima cerca de 4 °F."
-   },
-   {
-    "name": "Lunes",
-    "text": "Soleado, máxima cerca de 20 °F."
-   },
-   {
-    "name": "Lunes en la noche",
-    "text": "Parcialmente nublado, mínima cerca de 4 °F."
-   },
-   {
-    "name": "Martes",
-    "text": "Mayormente soleado, máxima cerca de 18 °F."
-   },
-   {
-    "name": "Martes en la noche",
-    "text": "Parcialmente nublado, mínima cerca de 1 °F."
-   },
-   {
-    "name": "Miércoles",
-    "text": "Mayormente soleado, con posibles chubascos de nieve después de las 5 pm. Máxima cerca de 19 °F."
-   },
-   {
-    "name": "Miércoles en la noche",
-    "text": "Posibles chubascos de nieve antes de las 5 am. Parcialmente nublado, mínima cerca de 8 °F."
-   },
-   {
-    "name": "Jueves",
-    "text": "Mayormente soleado, máxima cerca de 23 °F."
-   },
-   {
-    "name": "Jueves en la noche",
-    "text": "Mayormente despejado, con ligera posibilidad de chubascos de nieve después de las 5 am. Mínima cerca de 9 °F."
-   }
-  ]
- },
- "discussion": {
-  "source": "OpenSnow · Vail Daily Snow",
-  "author": "Joel Gratz",
-  "date": "2026-12-04",
-  "headline": "Una tormenta de fin de semana",
-  "url": "https://opensnow.com/dailysnow/vail"
- },
- "news": {
-  "checked": "2026-12-04",
-  "signal": 0,
-  "announced_date": null,
-  "label": "Sin señales",
-  "summary": "Los Back Bowls siguen cerrados (0 de 55 pistas abiertas) y no encontramos anuncio oficial ni reportes de trabajos de apertura.",
-  "items": [
-   {
-    "title": "Vail Mountain ya ofrece esquí de la cima a la base",
-    "source": "Vail Daily",
-    "url": "https://www.vaildaily.com/news/vail-mountain-now-offering-top-to-bottom-skiing/",
-    "date": "2026-12-01"
-   },
-   {
-    "title": "Denver sigue esperando nieve; dos tormentas podrían cambiarlo",
-    "source": "Colorado Public Radio",
-    "url": "https://www.cpr.org/2026/12/02/snow-storm-across-colorado/",
-    "date": "2026-12-02"
-   },
-   {
-    "title": "Se espera más nieve esta semana, una esperanza para los centros de esquí de Colorado en apuros",
-    "source": "Colorado Public Radio",
-    "url": "https://www.cpr.org/2026/12/01/snow-expected-colorado-ski-resorts/",
-    "date": "2026-12-01"
-   },
-   {
-    "title": "La primera tormenta de Colorado favorece al sur, con hasta 10 pulgadas en Wolf Creek",
-    "source": "SnowBrains",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSmFWY2ctcU1DMG1YSmhqaldWMlJPOHg3S29iQXlrLVdOc19pbVRaMWtKN2NXcXVhbTdVSTN2d3BvUkpIN2hJeHRxTGJ0eF9vb0VLMTJ1RmVEWWd6NDR0QlJfN0ZucndKZTZrUURCczN5NTEyNFlFT0gya1d6aExxU3U0czlGTlhqd2Jnc0JPdFNYV05CQmdxUGdNYUY2dFNfOWh5dFA0d3AyempPRTJFekUxMGw4QQ?oc=5",
-    "date": "2026-12-01"
-   },
-   {
-    "title": "Vail Mountain abre terreno nuevo en Acción de Gracias",
-    "source": "Vail Daily",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRUM5ckhYTjRoUHI0NUxiTmtZZ0FSSlIteXByaFNaTmlhTE1tUm9NVmJvb3o2R0d6ZUlycEpFaVVKc2hUYVpZVkZrd09NR1JZb2poV21iRWZQa3FHdkJyYnVHYjFaQWlVYVVzWlRoMzZiUFo2eDc2dnZ2Sm56dVZ1TEliYXhFQQ?oc=5",
-    "date": "2026-11-26"
-   }
-  ]
- }
+  "updated": "2026-12-08T00:13:54Z",
+  "afd": {
+    "issued": "2026-12-07T23:11:00+00:00",
+    "office": "NWS Grand Junction",
+    "url": "https://forecast.weather.gov/product.php?site=GJT&issuedby=GJT&product=AFD&format=txt&version=1&glossary=0",
+    "bullets": [
+      "Tiempo mayormente seco y templado en la región durante casi toda la semana laboral.",
+      "Miércoles: una onda rápida del noroeste podría dejar nevadas ligeras en las montañas del norte y centro de Colorado.",
+      "Viernes al fin de semana: un sistema más fuerte desde el Pacífico Noroeste traería nieve y un frente frío; la mayor parte del impacto se quedaría al norte.",
+      "Confianza baja en los totales: los modelos difieren bastante y, con poca humedad, incluso los escenarios más nevados se ven modestos."
+    ]
+  },
+  "nws": {
+    "issued": "2026-12-07T23:51:59+00:00",
+    "periods": [
+      {
+        "name": "Esta tarde",
+        "text": "Soleado, máxima cerca de 16 °F. Viento muy ligero del oeste-noroeste."
+      },
+      {
+        "name": "Esta noche",
+        "text": "Mayormente despejado, mínima cerca de -2 °F. Viento del noreste de 0 a 5 mph."
+      },
+      {
+        "name": "Martes",
+        "text": "Soleado, máxima cerca de 15 °F. Sensación térmica de hasta -10 °F. Viento del noroeste de 0 a 5 mph."
+      },
+      {
+        "name": "Martes en la noche",
+        "text": "Posibles chubascos de nieve después de las 5 am. Mayormente despejado, mínima cerca de 3 °F. Viento del sur-suroeste de 0 a 5 mph. Probabilidad de precipitación: 30%."
+      },
+      {
+        "name": "Miércoles",
+        "text": "Posibles chubascos de nieve antes de las 5 pm. Parcialmente soleado, máxima cerca de 16 °F. Viento del oeste de 5 a 10 mph con ráfagas de hasta 30 mph. Probabilidad de precipitación: 40%."
+      },
+      {
+        "name": "Miércoles en la noche",
+        "text": "Parcialmente nublado, mínima cerca de 8 °F."
+      },
+      {
+        "name": "Jueves",
+        "text": "Soleado, máxima cerca de 24 °F."
+      },
+      {
+        "name": "Jueves en la noche",
+        "text": "Mayormente despejado, mínima cerca de 10 °F."
+      },
+      {
+        "name": "Viernes",
+        "text": "Chubascos de nieve después de las 5 pm. Mayormente soleado, máxima cerca de 27 °F. Posible acumulación de menos de una pulgada."
+      },
+      {
+        "name": "Viernes en la noche",
+        "text": "Chubascos de nieve. Nublado, mínima cerca de 1 °F. Posible acumulación de 1 a 2 pulgadas."
+      },
+      {
+        "name": "Sábado",
+        "text": "Posibles chubascos de nieve. Parcialmente soleado, máxima cerca de 6 °F. Poca o ninguna acumulación."
+      },
+      {
+        "name": "Sábado en la noche",
+        "text": "Posibles chubascos de nieve antes de las 5 am. Parcialmente nublado, mínima cerca de -6 °F."
+      },
+      {
+        "name": "Domingo",
+        "text": "Ligera probabilidad de chubascos de nieve después de las 5 pm. Mayormente soleado, máxima cerca de 9 °F."
+      },
+      {
+        "name": "Domingo en la noche",
+        "text": "Posibles chubascos de nieve. Mayormente nublado, mínima cerca de 2 °F."
+      }
+    ]
+  },
+  "discussion": {
+    "source": "OpenSnow · Vail Daily Snow",
+    "author": "Joel Gratz",
+    "date": "2026-12-04",
+    "headline": "Una tormenta de fin de semana",
+    "url": "https://opensnow.com/dailysnow/vail"
+  },
+  "news": {
+    "checked": "2026-12-07",
+    "signal": 0,
+    "announced_date": null,
+    "label": "Sin señales",
+    "summary": "Los Back Bowls siguen cerrados (0 de 55 pistas abiertas). No encontramos anuncio oficial de fecha ni reportes de trabajos de apertura; el pronóstico apunta a poca nieve esta semana.",
+    "items": [
+      {
+        "title": "Vail Mountain ya ofrece esquí de la cima a la base",
+        "source": "Vail Daily",
+        "url": "https://www.vaildaily.com/news/vail-mountain-now-offering-top-to-bottom-skiing/",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Denver sigue esperando nieve; dos tormentas podrían cambiarlo",
+        "source": "Colorado Public Radio",
+        "url": "https://www.cpr.org/2026/12/02/snow-storm-across-colorado/",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Se espera más nieve esta semana, una esperanza para los centros de esquí de Colorado en apuros",
+        "source": "Colorado Public Radio",
+        "url": "https://www.cpr.org/2026/12/01/snow-expected-colorado-ski-resorts/",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "La primera tormenta de Colorado favorece al sur, con hasta 10 pulgadas en Wolf Creek",
+        "source": "SnowBrains",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSmFWY2ctcU1DMG1YSmhqaldWMlJPOHg3S29iQXlrLVdOc19pbVRaMWtKN2NXcXVhbTdVSTN2d3BvUkpIN2hJeHRxTGJ0eF9vb0VLMTJ1RmVEWWd6NDR0QlJfN0ZucndKZTZrUURCczN5NTEyNFlFT0gya1d6aExxU3U0czlGTlhqd2Jnc0JPdFNYV05CQmdxUGdNYUY2dFNfOWh5dFA0d3AyempPRTJFekUxMGw4QQ?oc=5",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Vail Mountain abre terreno nuevo en Acción de Gracias",
+        "source": "Vail Daily",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRUM5ckhYTjRoUHI0NUxiTmtZZ0FSSlIteXByaFNaTmlhTE1tUm9NVmJvb3o2R0d6ZUlycEpFaVVKc2hUYVpZVkZrd09NR1JZb2poV21iRWZQa3FHdkJyYnVHYjFaQWlVYVVzWlRoMzZiUFo2eDc2dnZ2Sm56dVZ1TEliYXhFQQ?oc=5",
+        "date": "2026-11-26"
+      }
+    ]
+  }
 }
