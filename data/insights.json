@@ -1,91 +1,97 @@
 {
-  "updated": "2026-12-08T00:13:54Z",
+  "updated": "2026-12-08T18:08:45Z",
   "afd": {
-    "issued": "2026-12-07T23:11:00+00:00",
+    "issued": "2026-12-08T11:21:00+00:00",
     "office": "NWS Grand Junction",
     "url": "https://forecast.weather.gov/product.php?site=GJT&issuedby=GJT&product=AFD&format=txt&version=1&glossary=0",
     "bullets": [
-      "Tiempo mayormente seco y templado en la región durante casi toda la semana laboral.",
-      "Miércoles: una onda rápida del noroeste podría dejar nevadas ligeras en las montañas del norte y centro de Colorado.",
-      "Viernes al fin de semana: un sistema más fuerte desde el Pacífico Noroeste traería nieve y un frente frío; la mayor parte del impacto se quedaría al norte.",
-      "Confianza baja en los totales: los modelos difieren bastante y, con poca humedad, incluso los escenarios más nevados se ven modestos."
+      "Semana mayormente seca y templada hasta el jueves.",
+      "Miércoles: un sistema rápido podría dejar nieve ligera en las montañas del norte (Park Range), 1-2 pulgadas como máximo; poco para Vail.",
+      "Viernes al fin de semana: llega un sistema más fuerte, pero con poca humedad; los modelos coinciden en la trayectoria y no esperan acumulaciones impresionantes.",
+      "El sábado entra aire muy frío: máximas 10-20 °F más bajas, posiblemente el día más frío de la temporada."
     ]
   },
   "nws": {
-    "issued": "2026-12-07T23:51:59+00:00",
+    "issued": "2026-12-08T16:32:10+00:00",
     "periods": [
       {
-        "name": "Esta tarde",
-        "text": "Soleado, máxima cerca de 16 °F. Viento muy ligero del oeste-noroeste."
+        "name": "Hoy",
+        "text": "Soleado, máxima cerca de 15 °F. Viento del noroeste de unos 5 mph."
       },
       {
         "name": "Esta noche",
-        "text": "Mayormente despejado, mínima cerca de -2 °F. Viento del noreste de 0 a 5 mph."
-      },
-      {
-        "name": "Martes",
-        "text": "Soleado, máxima cerca de 15 °F. Sensación térmica de hasta -10 °F. Viento del noroeste de 0 a 5 mph."
-      },
-      {
-        "name": "Martes en la noche",
-        "text": "Posibles chubascos de nieve después de las 5 am. Mayormente despejado, mínima cerca de 3 °F. Viento del sur-suroeste de 0 a 5 mph. Probabilidad de precipitación: 30%."
+        "text": "Ligera probabilidad de chubascos de nieve después de las 5 am. Parcialmente nublado, mínima cerca de -1 °F. Sensación térmica de hasta -12 °F. Viento del oeste-noroeste de unos 5 mph. Probabilidad de precipitación: 20%."
       },
       {
         "name": "Miércoles",
-        "text": "Posibles chubascos de nieve antes de las 5 pm. Parcialmente soleado, máxima cerca de 16 °F. Viento del oeste de 5 a 10 mph con ráfagas de hasta 30 mph. Probabilidad de precipitación: 40%."
+        "text": "Probabilidad de chubascos de nieve antes de las 5 pm. Parcialmente soleado, máxima cerca de 16 °F. Viento del oeste-noroeste de 10 a 15 mph, con ráfagas de hasta 35 mph. Probabilidad de precipitación: 30%."
       },
       {
         "name": "Miércoles en la noche",
-        "text": "Parcialmente nublado, mínima cerca de 8 °F."
+        "text": "Parcialmente nublado, mínima cerca de 8 °F. Viento del oeste-suroeste de 5 a 10 mph, con ráfagas de hasta 25 mph."
       },
       {
         "name": "Jueves",
-        "text": "Soleado, máxima cerca de 24 °F."
+        "text": "Soleado, máxima cerca de 24 °F. Viento del oeste-suroeste de unos 5 mph."
       },
       {
         "name": "Jueves en la noche",
-        "text": "Mayormente despejado, mínima cerca de 10 °F."
+        "text": "Mayormente despejado, mínima cerca de 11 °F."
       },
       {
         "name": "Viernes",
-        "text": "Chubascos de nieve después de las 5 pm. Mayormente soleado, máxima cerca de 27 °F. Posible acumulación de menos de una pulgada."
+        "text": "Chubascos de nieve después de las 5 pm. Soleado, máxima cerca de 28 °F. Posible acumulación de menos de una pulgada."
       },
       {
         "name": "Viernes en la noche",
-        "text": "Chubascos de nieve. Nublado, mínima cerca de 1 °F. Posible acumulación de 1 a 2 pulgadas."
+        "text": "Chubascos de nieve. Nublado, mínima cerca de 1 °F. Posible acumulación de 2 a 4 pulgadas."
       },
       {
         "name": "Sábado",
-        "text": "Posibles chubascos de nieve. Parcialmente soleado, máxima cerca de 6 °F. Poca o ninguna acumulación."
+        "text": "Probabilidad de chubascos de nieve. Parcialmente soleado, máxima cerca de 6 °F. Posible acumulación de menos de una pulgada."
       },
       {
         "name": "Sábado en la noche",
-        "text": "Posibles chubascos de nieve antes de las 5 am. Parcialmente nublado, mínima cerca de -6 °F."
+        "text": "Probabilidad de chubascos de nieve antes de las 5 am. Parcialmente nublado, mínima cerca de -6 °F. Posible acumulación de menos de media pulgada."
       },
       {
         "name": "Domingo",
-        "text": "Ligera probabilidad de chubascos de nieve después de las 5 pm. Mayormente soleado, máxima cerca de 9 °F."
+        "text": "Probabilidad de chubascos de nieve después de las 5 pm. Mayormente soleado, máxima cerca de 9 °F."
       },
       {
         "name": "Domingo en la noche",
-        "text": "Posibles chubascos de nieve. Mayormente nublado, mínima cerca de 2 °F."
+        "text": "Probabilidad de chubascos de nieve. Mayormente nublado, mínima cerca de 4 °F. Posible acumulación de alrededor de una pulgada."
+      },
+      {
+        "name": "Lunes",
+        "text": "Probabilidad de chubascos de nieve. Parcialmente soleado, máxima cerca de 13 °F. Posible acumulación de menos de una pulgada."
+      },
+      {
+        "name": "Lunes en la noche",
+        "text": "Probabilidad de chubascos de nieve. Mayormente nublado, mínima cerca de 7 °F. Posible acumulación de menos de una pulgada."
       }
     ]
   },
   "discussion": {
     "source": "OpenSnow · Vail Daily Snow",
     "author": "Joel Gratz",
-    "date": "2026-12-04",
-    "headline": "Una tormenta de fin de semana",
+    "date": "2026-12-08",
+    "headline": "La nieve regresa el miércoles",
     "url": "https://opensnow.com/dailysnow/vail"
   },
   "news": {
-    "checked": "2026-12-07",
+    "checked": "2026-12-08",
     "signal": 0,
     "announced_date": null,
     "label": "Sin señales",
-    "summary": "Los Back Bowls siguen cerrados (0 de 55 pistas abiertas). No encontramos anuncio oficial de fecha ni reportes de trabajos de apertura; el pronóstico apunta a poca nieve esta semana.",
+    "summary": "Los Back Bowls siguen cerrados (0 de 55 pistas abiertas). No hay anuncio oficial de fecha ni reportes de trabajos de apertura; vienen varias tormentas pequeñas esta semana.",
     "items": [
+      {
+        "title": "Todas las áreas de esquí de Summit County abrirán más terreno este fin de semana",
+        "source": "Summit Daily",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZV9KRVZVNHhHSkh1QVh4aVR0WXVzMU9yVnRuVkowNHpTM3RXQVJ6RzhFbWJ1ZjlqRktPOXV0YjNFUUthZXFJa3d3YUQzMG1qcTdVSEhlbGdoTEljOVhXSldVaTl6b3lYYkVLTUJGd0ZlTUVnc296Z1psS0pCWGdqcWNPbTB1ZmlIekdscTRaMmpqR29rOWU3SXcxU01Kd0VqTy0zTkw4eXg5WExWalNIdG9FS2lQMkRRN2RKa1pjR2hSTzlIU2htbjk4bTd1ZjdRTHhZRFBuVHhFbGtHdFhBWnlFbWxRM0E?oc=5",
+        "date": "2026-12-04"
+      },
       {
         "title": "Vail Mountain ya ofrece esquí de la cima a la base",
         "source": "Vail Daily",
@@ -109,12 +115,6 @@
         "source": "SnowBrains",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSmFWY2ctcU1DMG1YSmhqaldWMlJPOHg3S29iQXlrLVdOc19pbVRaMWtKN2NXcXVhbTdVSTN2d3BvUkpIN2hJeHRxTGJ0eF9vb0VLMTJ1RmVEWWd6NDR0QlJfN0ZucndKZTZrUURCczN5NTEyNFlFT0gya1d6aExxU3U0czlGTlhqd2Jnc0JPdFNYV05CQmdxUGdNYUY2dFNfOWh5dFA0d3AyempPRTJFekUxMGw4QQ?oc=5",
         "date": "2026-12-01"
-      },
-      {
-        "title": "Vail Mountain abre terreno nuevo en Acción de Gracias",
-        "source": "Vail Daily",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRUM5ckhYTjRoUHI0NUxiTmtZZ0FSSlIteXByaFNaTmlhTE1tUm9NVmJvb3o2R0d6ZUlycEpFaVVKc2hUYVpZVkZrd09NR1JZb2poV21iRWZQa3FHdkJyYnVHYjFaQWlVYVVzWlRoMzZiUFo2eDc2dnZ2Sm56dVZ1TEliYXhFQQ?oc=5",
-        "date": "2026-11-26"
       }
     ]
   }
