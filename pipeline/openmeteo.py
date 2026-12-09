@@ -98,3 +98,25 @@ def fetch_ensembles():
         if name in out:
             errors.pop(name, None)
     return out, errors
+
+
+HOURLY_VARS = ("temperature_2m,precipitation,precipitation_probability,weather_code,cloud_cover,"
+               "wind_speed_10m,wind_gusts_10m,wind_direction_10m,freezing_level_height,is_day")
+
+
+def fetch_hourly(hours=96):
+    """Hour-by-hour forecast for the next days at 3,390 m (Open-Meteo best match: HRRR/NBM/GFS blend).
+    The page asks Open-Meteo for this itself when it opens; this copy is the fallback."""
+    from common import now_utc_iso, slr
+    p = dict(BASE, hourly=HOURLY_VARS, forecast_days=6, past_days=0)
+    h = get("https://api.open-meteo.com/v1/forecast", params=p, timeout=60, tries=2)["hourly"]
+    rows = []
+    for i, t in enumerate(h["time"]):
+        tc, pr = h["temperature_2m"][i], h["precipitation"][i]
+        if tc is None:
+            continue
+        rows.append(dict(t=t, tc=round(tc, 1), mm=pr, cm=round((pr or 0) * slr(tc) / 10, 2),
+                         pp=h["precipitation_probability"][i], code=h["weather_code"][i], cc=h["cloud_cover"][i],
+                         ws=h["wind_speed_10m"][i], wg=h["wind_gusts_10m"][i], wd=h["wind_direction_10m"][i],
+                         fl=h["freezing_level_height"][i], day=h["is_day"][i]))
+    return dict(source="Open-Meteo", generated_at=now_utc_iso(), rows=rows)

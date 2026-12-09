@@ -79,6 +79,13 @@
     <div class="kv kv3" id="fc-tot"></div>
     <div class="chart" id="ch-fc"></div>
     <div class="legend" id="lg-fc"></div>
+    <div class="card hr-card" id="hr-card">
+      <div class="sp-head"><div class="cardtitle">Por hora · próximos 4 días</div><div class="small muted" id="hr-upd"></div></div>
+      <div class="hr-sum small" id="hr-sum"></div>
+      <div class="chips hr-days" id="hr-days" role="group" aria-label="Ir al día"></div>
+      <div class="hr-wrap"><div class="hr-labels" aria-hidden="true"><span></span><span></span><span>Temp.</span><span>Nieve</span><span>Prob.</span><span>Viento</span></div><div class="hr-strip" id="hr-strip"></div></div>
+      <p class="tiny muted" id="hr-note"></p>
+    </div>
     <h3>Lo que viene</h3>
     <ul class="list story" id="fc-story"></ul>
     <h3>Día por día</h3>
@@ -114,16 +121,6 @@
   </section>
 
   <!-- ============ SATÉLITE ============ -->
-  <section class="view" id="v-satelite">
-    <p class="sub first" id="sat-intro"></p>
-    <div class="satbox" id="satbox"></div>
-    <div class="chips" id="sat-layers" role="group" aria-label="Capa"></div>
-    <div class="kv kv3 gap" id="sat-kv"></div>
-    <h3>Nieve en la temporada</h3>
-    <div class="chart" id="ch-sat"></div>
-    <div class="legend" id="lg-sat"></div>
-    <details class="fold"><summary>Pasadas recientes</summary><ul class="list" id="sat-list"></ul></details>
-  </section>
 
   <!-- ============ HISTORIAL ============ -->
   <section class="view" id="v-historial">
@@ -159,7 +156,6 @@
   <a href="#pronostico" data-v="pronostico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 14.5a3.6 3.6 0 0 1 .2-7.2 5.2 5.2 0 0 1 10 1.3 3 3 0 0 1 .6 5.9Z"/><path d="M8 18.5h.01M12 20h.01M16 18.5h.01"/></svg><span>Pronóstico</span></a>
   <a href="#mapa" data-v="mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 6.5 6-2.5 6 2.5 6-2.5v13.5l-6 2.5-6-2.5-6 2.5Z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span>Mapa</span></a>
   <a href="#camaras" data-v="camaras"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6.5" width="12" height="11" rx="2"/><path d="m15 10.5 6-3.5v10l-6-3.5"/></svg><span>Cámaras</span></a>
-  <a href="#satelite" data-v="satelite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.5 9.5 4-4 3 3-4 4Z"/><path d="m12.5 17.5 4-4 3 3-4 4Z"/><path d="m10 12 2 2"/><circle cx="11" cy="13" r="1.6"/><path d="M15.5 3.5a5 5 0 0 1 5 5"/></svg><span>Satélite</span></a>
   <a href="#historial" data-v="historial"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11M10 20V5M16 20v-6M3 20.5h18"/></svg><span>Historial</span></a>
 </nav>
 

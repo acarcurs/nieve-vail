@@ -308,3 +308,27 @@ nav.tabbar span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-wi
 .sp-scale div:last-child i{border-radius:0 5px 5px 0}
 #sp-card .tiny{line-height:1.4}
 .chart svg :focus:not(:focus-visible){outline:none}
+/* Pronóstico por hora */
+.hr-sum{color:var(--ink-2);margin:6px 0 10px}
+.hr-days{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 0 8px}
+.hr-days::-webkit-scrollbar,.hr-strip::-webkit-scrollbar{display:none}
+.hr-days .chip{flex:none}
+.hr-days small{color:var(--accent);font-weight:700}
+.hr-wrap{display:flex;margin:0 -4px}
+.hr-labels,.hr-col{display:grid;grid-template-rows:16px 16px 28px 22px 44px 18px 18px;align-items:center;justify-items:center;row-gap:2px}
+.hr-labels{flex:none;width:44px;font-size:10.5px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.02em;justify-items:start;padding-left:4px;border-right:1px solid var(--line)}
+.hr-labels span:nth-child(1){grid-row:1}.hr-labels span:nth-child(2){grid-row:2/4}
+.hr-strip{display:flex;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.hr-col{flex:none;width:46px;scroll-snap-align:start;font-size:12px;color:var(--ink-2)}
+.hr-col.d0{border-left:1px solid var(--line)}
+.hr-col.sn{background:color-mix(in srgb,var(--accent) 7%,transparent)}
+.hr-day{font-size:11px;font-weight:700;color:var(--ink);white-space:nowrap;justify-self:start;padding-left:4px}
+.hr-h{font-size:11px;color:var(--muted)}
+.hr-col .ic{width:22px;height:22px}
+.hr-col .ic.snow{color:var(--accent)}
+.hr-t{font-size:14px;color:var(--ink)}
+.hr-s{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:44px;gap:2px}
+.hr-s i{display:block;width:14px;border-radius:3px 3px 0 0;background:var(--accent)}
+.hr-s em{font-style:normal;font-size:11px;font-weight:700;color:var(--accent);min-height:13px;line-height:13px}
+.hr-p.hi{color:var(--accent);font-weight:700}
+.hr-w small{font-size:10px;color:var(--muted)}

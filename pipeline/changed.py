@@ -26,7 +26,7 @@ def strip_live(L):
     if not L:
         return L
     L = dict(L)
-    for k in ("generated_at", "cumbre", "nws", "news_raw"):
+    for k in ("generated_at", "cumbre", "nws", "news_raw", "hourly"):
         L.pop(k, None)
     return L
 

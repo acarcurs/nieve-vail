@@ -2,6 +2,7 @@
 /* ---------- utilities ---------- */
 const $ = (s, r = document) => r.querySelector(s) || document.createElement("div");
 const MES = ["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+const DOW = ["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"];
 const DIA = ["dom","lun","mar","mié","jue","vie","sáb"];
 const d2n = s => Math.round(Date.UTC(+s.slice(0,4), +s.slice(5,7)-1, +s.slice(8,10)) / 864e5);
 const n2d = n => new Date(n * 864e5).toISOString().slice(0,10);
@@ -432,11 +433,81 @@ function heatCell(v, maxV){
 function dayIcon(kind){
   const P = { snow: ["M12 3v18", "M4.2 7.5l15.6 9", "M4.2 16.5l15.6-9", "M9.5 4.5 12 7l2.5-2.5", "M9.5 19.5 12 17l2.5 2.5"],
     cloud: ["M6.5 17.5a4 4 0 0 1 .3-8 5.5 5.5 0 0 1 10.6 1.4 3.3 3.3 0 0 1 .2 6.6Z"],
-    sun: ["M12 7.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9Z", "M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"] };
+    sun: ["M12 7.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9Z", "M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"],
+    moon: ["M19.5 14.5A7.5 7.5 0 1 1 9.5 4.5a6 6 0 0 0 10 10Z"],
+    rain: ["M6.5 14.5a4 4 0 0 1 .3-8 5.5 5.5 0 0 1 10.6 1.4 3.3 3.3 0 0 1 .2 6.6Z", "M8 17.5l-1 2.5M12 17.5l-1 2.5M16 17.5l-1 2.5"] };
   return sv("svg", { viewBox: "0 0 24 24", class: "ic " + kind, "aria-hidden": "true", fill: "none", stroke: "currentColor", "stroke-width": "1.8", "stroke-linecap": "round", "stroke-linejoin": "round" },
     ...P[kind].map(d => sv("path", { d })));
 }
+// ---------- Pronóstico por hora (Open-Meteo, se pide al abrir la página; respaldo en live.json) ----------
+let HR = null, hrBusy = false;
+const HR_URL = "https://api.open-meteo.com/v1/forecast?latitude=39.6064&longitude=-106.355&elevation=3390&timezone=America%2FDenver&forecast_days=6&hourly=temperature_2m,precipitation,precipitation_probability,weather_code,cloud_cover,wind_speed_10m,wind_gusts_10m,wind_direction_10m,freezing_level_height,is_day";
+const slrJS = t => t == null ? 13 : t >= 1 ? 0 : t >= -1 ? 8 : t >= -4 ? 11 : t >= -8 ? 14 : t >= -12 ? 17 : 15;
+async function loadHourly(force){
+  if (hrBusy || (!force && HR && Date.now() - HR.fetched < 20 * 60e3)) return false;
+  hrBusy = true;
+  try {
+    const r = await fetch(HR_URL, { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    const h = (await r.json()).hourly;
+    HR = { live: true, fetched: Date.now(), rows: h.time.map((t, i) => ({ t, tc: h.temperature_2m[i], mm: h.precipitation[i],
+      cm: (h.precipitation[i] || 0) * slrJS(h.temperature_2m[i]) / 10, pp: h.precipitation_probability[i], code: h.weather_code[i],
+      cc: h.cloud_cover[i], ws: h.wind_speed_10m[i], wg: h.wind_gusts_10m[i], wd: h.wind_direction_10m[i], fl: h.freezing_level_height[i], day: h.is_day[i] }))
+      .filter(x => x.tc != null) };
+    return true;
+  } catch (e) {
+    if (!HR && L.hourly) HR = { live: false, fetched: Date.parse(L.hourly.generated_at) || 0, rows: L.hourly.rows };
+    return false;
+  } finally { hrBusy = false; }
+}
+function hrIcon(x){
+  const k = x.cm >= 0.05 || [71, 73, 75, 77, 85, 86].includes(x.code) && x.tc < 1 ? "snow"
+    : x.mm >= 0.1 && x.tc >= 1 ? "rain" : (x.cc ?? 0) >= 60 || [3, 45, 48].includes(x.code) ? "cloud" : x.day ? "sun" : "moon";
+  return dayIcon(k);
+}
+const windU = k => k == null ? "–" : UNITS === "metric" ? Math.round(k) : Math.round(k / 1.609);
+const snowH = cm => UNITS === "metric" ? (cm < 0.05 ? "" : cm.toLocaleString("es-MX", { maximumFractionDigits: 1, minimumFractionDigits: cm < 10 ? 1 : 0 }))
+  : (cm < 0.13 ? "" : (cm / 2.54).toLocaleString("es-MX", { maximumFractionDigits: 1, minimumFractionDigits: 1 }));
+function renderHourly(){
+  const card = $("#hr-card");
+  if (!HR || !HR.rows || !HR.rows.length){ card.hidden = true; return; }
+  card.hidden = false;
+  const nowKey = new Intl.DateTimeFormat("sv-SE", { timeZone: "America/Denver", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", hourCycle: "h23" }).format(new Date()).replace(" ", "T").slice(0, 13);
+  const rows = HR.rows.filter(x => x.t.slice(0, 13) >= nowKey).slice(0, 96);
+  if (!rows.length){ card.hidden = true; return; }
+  const sum = n => rows.slice(0, n).reduce((a, x) => a + (x.cm || 0), 0);
+  $("#hr-sum").replaceChildren(el("span", null, "Próximas 24 h: ", el("b", null, len(sum(24) / 2.54, true))), el("span", null, " · 4 días: ", el("b", null, len(sum(96) / 2.54, true))));
+  const strip = $("#hr-strip"); strip.replaceChildren();
+  const maxCm = Math.max(1, ...rows.map(x => x.cm || 0)), dayStarts = [];
+  const today = rows[0].t.slice(0, 10);
+  rows.forEach((x, i) => {
+    const d = x.t.slice(0, 10), hh = +x.t.slice(11, 13), first = i === 0 || hh === 0;
+    if (first) dayStarts.push([d, i]);
+    const dn = d2n(d), lab = d === today ? "Hoy" : (dn - d2n(today) === 1 ? "Mañana" : DOW[new Date(dn * 864e5).getUTCDay()] + " " + new Date(dn * 864e5).getUTCDate());
+    const h12 = UNITS === "metric" ? hh + "h" : ((hh % 12) || 12) + (hh < 12 ? "a" : "p");
+    strip.append(el("div", { class: "hr-col" + (first ? " d0" : "") + (x.cm >= 0.05 ? " sn" : ""), "data-d": d, title: `${lab} ${hh}:00` },
+      el("span", { class: "hr-day" }, first ? lab : ""),
+      el("span", { class: "hr-h" }, i === 0 ? "Ahora" : h12),
+      hrIcon(x),
+      el("b", { class: "hr-t" }, tempC(x.tc)),
+      el("span", { class: "hr-s" }, el("i", { style: `height:${Math.round(Math.min(1, (x.cm || 0) / maxCm) * 26)}px` }), el("em", null, snowH(x.cm || 0))),
+      el("span", { class: "hr-p" + ((x.pp ?? 0) >= 50 ? " hi" : "") }, x.pp == null ? "–" : x.pp + "%"),
+      el("span", { class: "hr-w" }, windU(x.ws), el("small", null, (x.wg ?? 0) - (x.ws ?? 0) >= 15 ? " " + windU(x.wg) : ""))));
+  });
+  $("#hr-days").replaceChildren(...dayStarts.map(([d, i], k) => {
+    const dn = d2n(d), lab = d === today ? "Hoy" : DOW[new Date(dn * 864e5).getUTCDay()] + " " + new Date(dn * 864e5).getUTCDate();
+    const end = k + 1 < dayStarts.length ? dayStarts[k + 1][1] : rows.length;
+    const tot = rows.slice(i, end).reduce((a, x) => a + (x.cm || 0), 0);
+    return el("button", { type: "button", class: "chip", onclick: () => { const c = strip.children[i]; strip.scrollTo({ left: c.offsetLeft - strip.offsetLeft, behavior: "smooth" }); } },
+      lab, tot >= 0.5 ? el("small", null, " · " + len(tot / 2.54)) : "");
+  }));
+  const age = HR.fetched ? Math.round((Date.now() - HR.fetched) / 60e3) : null;
+  $("#hr-upd").textContent = age == null ? "" : age < 2 ? "al momento" : "hace " + (age < 60 ? age + " min" : Math.round(age / 60) + " h");
+  $("#hr-note").textContent = `Parte alta (3,390 m). Viento en ${UNITS === "metric" ? "km/h" : "mph"}, con ráfagas cuando pasan de 15 más. Fuente: Open-Meteo (combina HRRR, NBM y GFS); la nieve se calcula con la misma relación nieve/agua que Claude.` + (HR.live ? "" : " Sin conexión a Open-Meteo: es la copia de la última actualización.");
+}
 function renderPronostico(){
+  renderHourly();
+  loadHourly().then(ok => { if (ok) renderHourly(); });
   const C = L.cumbre || { days: [] };
   const days = C.days || [];
   const A = css("--accent");
@@ -910,9 +981,9 @@ function renderFooter(){
     ...(bad.length ? [el("p", null, "Sin actualizar ahora: " + bad.join(", ") + ".")] : []));
 }
 /* ---------- router & boot ---------- */
-const VIEWS = ["hoy", "pronostico", "mapa", "camaras", "satelite", "historial"];
+const VIEWS = ["hoy", "pronostico", "mapa", "camaras", "historial"];
 const rendered = {};
-const RENDER = { hoy: renderHoy, pronostico: renderPronostico, mapa: renderMapa, camaras: renderCamaras, satelite: renderSatelite, historial: renderHistorial };
+const RENDER = { hoy: renderHoy, pronostico: renderPronostico, mapa: renderMapa, camaras: renderCamaras, historial: renderHistorial };
 function route(){
   const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "hoy";
   for (const k of VIEWS){ $("#v-" + k).classList.toggle("on", k === v); }
@@ -1032,7 +1103,7 @@ async function refreshAll(){
     const [l, ins, sat, cm, ms, st, sp] = await Promise.all([getN("data/live.json", true), getN("data/insights.json"), getN("data/sat/index.json"), getN("data/cumbre_model.json"), getN("data/map/status.json"), getN("data/status.json"), getN("data/snowpack.json")]);
     L = l; INS = ins || INS; SAT = sat || SAT; CM = cm || CM; MAPST = ms || MAPST; STATUS = st || STATUS; SP = sp || SP;
     mergeInsights();
-    await liveVail();
+    await Promise.all([liveVail(), loadHourly(true)]);
     M = runModel(); renderHeader(); renderFooter(); rerenderAll();
     const now = [L.generated_at, (L.report || {}).updated_text, SAT && SAT.overlay && SAT.overlay.id, INS && INS.updated].join("|");
     text = now !== prev ? "Datos nuevos" : "Al día"; cls = "ok";

@@ -102,6 +102,10 @@ def main():
             save_json(SNOWPACK, sp)
             s.info = dict(seasons=len(sp["seasons"]), ref=sp["ref"], por_first=sp["por_first"])
 
+    with Step(status, "hourly") as s:
+        live["hourly"] = openmeteo.fetch_hourly()
+        s.info = dict(hours=len(live["hourly"]["rows"]))
+
     with Step(status, "nws") as s:
         n = nws.fetch()
         live["nws"] = n
