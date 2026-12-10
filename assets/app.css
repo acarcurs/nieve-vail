@@ -332,3 +332,5 @@ nav.tabbar span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-wi
 .hr-s em{font-style:normal;font-size:11px;font-weight:700;color:var(--accent);min-height:13px;line-height:13px}
 .hr-p.hi{color:var(--accent);font-weight:700}
 .hr-w small{font-size:10px;color:var(--muted)}
+.h2row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.h2row h2{margin-bottom:8px}

@@ -54,6 +54,24 @@ class Step:
         return True        # never stop the run
 
 
+
+def archive_vail_season(hist, today):
+    """data/vail_seasons.json: {season start year: [{date, trails_open, bb_trails_open, season_total}]}."""
+    path = os.path.join(DATA, "vail_seasons.json")
+    arch = load_json(path) or {}
+    if "2025" not in arch:
+        st = load_json(os.path.join(DATA, "static.json")) or {}
+        if st.get("last_season"):
+            arch["2025"] = st["last_season"]
+    sy = today.year if today.month >= 8 else today.year - 1
+    keep = ("date", "trails_open", "bb_trails_open", "season_total")
+    rows = {r["date"]: r for r in arch.get(str(sy), [])}
+    for r in hist:
+        if r.get("date", "") >= f"{sy}-08-01":
+            rows[r["date"]] = {k: r.get(k) for k in keep}
+    arch[str(sy)] = [rows[d] for d in sorted(rows)]
+    save_json(path, arch)
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--osm", action="store_true")
@@ -77,6 +95,7 @@ def main():
             live["report"] = v["report"]
         if v.get("history_vail"):
             live["history_vail"] = v["history_vail"]
+            archive_vail_season(v["history_vail"], today)
         s.info = dict(date=v.get("latest_date"))
         # lifts show "Closed" after hours: remember which ones ran at any point today
         lt = prev.get("lifts_today") or {}

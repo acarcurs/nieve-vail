@@ -70,6 +70,8 @@ def main():
     if b is not None and (a is None or {k: v for k, v in a.items() if k != "generated_at"} != {k: v for k, v in b.items() if k != "generated_at"}):
         reasons.append("snowpack")
     out = subprocess.check_output(["git", "status", "--porcelain", "--", "data"]).decode()
+    if any(l[3:].strip() == "data/vail_seasons.json" and l.startswith("??") for l in out.splitlines()):
+        reasons.append("vail_seasons new")
     if any(l[3:].startswith("data/sat/") and l[3:].endswith((".jpg", ".png")) for l in out.splitlines()):
         reasons.append("satellite image")
     try:

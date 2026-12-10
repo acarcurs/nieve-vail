@@ -48,7 +48,7 @@ const pct = p => (p < 0.005 ? "<1" : p > 0.995 ? ">99" : Math.round(p * 100)) + 
 
 /* ---------- state ---------- */
 let S = null, L = null, M = null;   // static, live, model results
-let INS = null, SAT = null, CM = null, MAPST = null, OSMGEO = null, STATUS = null, SP = null;   // insights, satellite, trained forecast model, map status
+let INS = null, SAT = null, CM = null, MAPST = null, OSMGEO = null, STATUS = null, SP = null, VS = null;   // insights, satellite, trained forecast model, map status
 let selTarget = null, cmpSeason = "2025";
 
 /* ---------- model ---------- */
@@ -908,32 +908,93 @@ function spChart(host, o){
       B.p50[i] != null ? { n: "Mediana", v: sweFmt(B.p50[i]), c: css("--ink-2") } : null,
       B.p30[i] != null ? { n: "Normal", v: swe1(B.p30[i]) + "–" + sweFmt(B.p70[i]), c: css("--muted") } : null].filter(Boolean) }));
 }
+// ---------- Nevada acumulada y pistas abiertas: esta temporada contra la que elijas ----------
+let totCmp = null, trailsCmp = null;
+const SNOTEL_SNOW = 14.5;   // pulgadas de nieve por pulgada de agua ganada (calibrado con lo que reportó Vail en 2025-26)
+function vailSeason(y){
+  const a = (VS && VS[y]) || (+y === 2025 ? S.last_season : null);
+  return a && a.length ? a : null;
+}
+function snotelSnow(y){        // nevada acumulada estimada con SNOTEL #842: agua ganada cada día × relación nieve/agua
+  const a = SP && SP.seasons && SP.seasons[y]; if (!a) return null;
+  const out = []; let acc = 0;
+  for (let i = 1; i < a.length; i++){
+    if (a[i] == null || a[i - 1] == null) continue;
+    const g = a[i] - a[i - 1];
+    if (g >= 0.1 && SP.days[i] < "06-01" || g >= 0.1 && SP.days[i] >= "08") acc += g * SNOTEL_SNOW;
+    out.push([SP.days[i], acc]);
+  }
+  return out;
+}
+function seasonX(sy, from, date){      // fecha de otra temporada -> misma fecha en esta temporada
+  const md = date.slice(5);
+  if (md === "02-29") return null;
+  return d2n((md >= "08" ? sy : sy + 1) + "-" + md);
+}
+function fillSelect(sel, years, val, onchange){
+  sel.replaceChildren(...years.map(y => el("option", { value: y }, sLab(y))));
+  sel.value = val; sel.onchange = () => onchange(sel.value);
+}
+function renderCompareCharts(sy, A, O, G, toU){
+  const hist = L.history_vail || [];
+  const tx0 = d2n(sy + "-11-01"), tx1 = d2n((sy + 1) + "-04-30");
+  const lenU = v => len(UNITS === "metric" ? v / 2.54 : v);
+  // --- Nevada acumulada
+  const snowYears = Object.keys((SP && SP.seasons) || {}).filter(y => +y < sy);
+  for (const y of Object.keys(VS || {})) if (+y < sy && !snowYears.includes(y)) snowYears.push(y);
+  if (!snowYears.includes("2025") && sy > 2025) snowYears.push("2025");
+  snowYears.sort((a, b) => b - a);
+  if (!totCmp || !snowYears.includes(totCmp)) totCmp = snowYears.includes(String(sy - 1)) ? String(sy - 1) : snowYears[0];
+  fillSelect($("#tot-cmp"), snowYears, totCmp, v => { totCmp = v; renderHistorial(); });
+  const curT = hist.filter(h => h.season_total != null && h.date >= sy + "-08-01").map(h => [d2n(h.date), toU(h.season_total)]);
+  const rep = vailSeason(totCmp);
+  let cmpT, estimated = false;
+  if (rep && rep.some(r => r.season_total != null)) cmpT = rep.filter(r => r.season_total != null).map(r => [seasonX(sy, totCmp, r.date), toU(r.season_total)]).filter(p => p[0] != null);
+  else { estimated = true; cmpT = (snotelSnow(totCmp) || []).map(([md, v]) => [seasonX(sy, totCmp, "0000-" + md), toU(v)]).filter(p => p[0] != null && p[0] >= tx0 - 31 && p[0] <= tx1); }
+  const cl = sLab(totCmp) + (estimated ? " (estimado)" : "");
+  legend($("#lg-tot"), [{ n: "Esta temporada", c: A }, { n: cl, c: O }]);
+  const vis = p => p[0] >= tx0 && p[0] <= tx1;
+  const tmax = Math.max(10, ...curT.filter(vis).map(p => p[1]), ...cmpT.filter(vis).map(p => p[1]));
+  const tt = niceTicks(tmax, 4);
+  lineChart($("#ch-tot"), { x: [tx0, tx1], y: [0, tt[tt.length - 1]], yTicks: tt, yFmt: v => String(Math.round(v)), yUnit: UNITS === "metric" ? "cm" : "in", height: 190, aria: "Nevada acumulada",
+    series: [{ pts: cmpT, c: O }, { pts: curT, c: A, end: true }],
+    tip: { xs: [...new Set([...cmpT, ...curT].map(p => p[0]).filter(x => x >= tx0 && x <= tx1))].sort((a, b) => a - b), rows: (x, Y) => {
+      const a = curT.find(p => p[0] === x), b = cmpT.find(p => p[0] === x);
+      return { title: fmtD(x), rows: [a ? { n: "Esta temporada", v: lenU(a[1]), c: A, py: Y(a[1]) } : null, b ? { n: cl, v: lenU(b[1]), c: O, py: Y(b[1]) } : null].filter(Boolean) }; } } });
+  $("#tot-note").textContent = estimated
+    ? `Vail no tiene reporte diario guardado de ${sLab(totCmp)}: esa línea se estima con el agua que ganó la estación SNOTEL Vail Mountain cada día (≈ ${SNOTEL_SNOW} de nieve por 1 de agua). Suele quedar cerca de lo que reporta Vail, pero no es su número oficial.`
+    : "Lo que reportó Vail cada día.";
+  // --- Pistas abiertas: solo hay temporadas con reporte diario guardado (desde 2025-26)
+  const trYears = [...new Set([...Object.keys(VS || {}), ...(sy > 2025 ? ["2025"] : [])])].filter(y => +y < sy && vailSeason(y)).sort((a, b) => b - a);
+  const tsel = $("#trails-cmp");
+  tsel.parentElement.hidden = !trYears.length;
+  const curP = hist.filter(h => h.trails_open != null && h.date >= sy + "-08-01").map(h => [d2n(h.date), h.trails_open]);
+  const curB = hist.filter(h => h.bb_trails_open != null && h.date >= sy + "-08-01").map(h => [d2n(h.date), h.bb_trails_open]);
+  let cmpP = [], cmpB = [], tl = "";
+  if (trYears.length){
+    if (!trailsCmp || !trYears.includes(trailsCmp)) trailsCmp = trYears[0];
+    fillSelect(tsel, trYears, trailsCmp, v => { trailsCmp = v; renderHistorial(); });
+    const rows = vailSeason(trailsCmp);
+    cmpP = rows.filter(r => r.trails_open != null).map(r => [seasonX(sy, trailsCmp, r.date), r.trails_open]).filter(p => p[0] != null);
+    cmpB = rows.filter(r => r.bb_trails_open != null).map(r => [seasonX(sy, trailsCmp, r.date), r.bb_trails_open]).filter(p => p[0] != null);
+    tl = sLab(trailsCmp);
+  }
+  legend($("#lg-trails"), [{ n: "Esta temporada", c: A }, ...(tl ? [{ n: tl, c: O }] : []), { n: "Back Bowls", c: G }]);
+  lineChart($("#ch-trails"), { x: [tx0, tx1], y: [0, 280], yTicks: [0, 70, 140, 210, 280], yFmt: v => String(v), height: 190, aria: "Pistas abiertas por día",
+    series: [{ pts: cmpB, c: G, w: 1.5 }, { pts: cmpP, c: O }, { pts: curB, c: G, w: 1.5 }, { pts: curP, c: A, end: true }],
+    tip: { xs: [...new Set([...cmpP, ...curP].map(p => p[0]).filter(x => x >= tx0 && x <= tx1))].sort((a, b) => a - b), rows: (x, Y) => {
+      const a = curP.find(p => p[0] === x), b = cmpP.find(p => p[0] === x), c = curB.find(p => p[0] === x), d = cmpB.find(p => p[0] === x);
+      return { title: fmtD(x), rows: [a ? { n: "Esta temporada", v: String(a[1]), c: A, py: Y(a[1]) } : null, c ? { n: "Back Bowls hoy", v: String(c[1]), c: G } : null,
+        b ? { n: tl, v: String(b[1]), c: O, py: Y(b[1]) } : null, d ? { n: "Back Bowls " + tl, v: String(d[1]), c: G } : null].filter(Boolean) }; } } });
+  $("#trails-note").textContent = "Solo hay conteo diario de pistas desde 2025-26 (no existe un archivo público de años anteriores). Cada temporada se va guardando sola, así que el próximo invierno ya podrás comparar contra esta.";
+}
 function renderHistorial(){
   const A = css("--ink"), O = css("--accent-2"), G = css("--muted");
   const sy = M.syear;
   const toU = v => UNITS === "metric" ? v * 2.54 : v;
   renderSnowpack();
   renderOpenPlot();
-  // Vail reported totals
-  const hist = L.history_vail || [], last = S.last_season || [];
-  const shift = d2n(sy + "-10-01") - d2n((sy - 1) + "-10-01");
-  const tx0 = d2n(sy + "-11-01"), tx1 = d2n((sy + 1) + "-04-30");
-  const curT = hist.filter(h => h.season_total != null).map(h => [d2n(h.date), toU(h.season_total)]);
-  const lastT = last.filter(h => h.season_total != null).map(h => [d2n(h.date) + shift, toU(h.season_total)]);
-  legend($("#lg-tot"), [{ n: "Esta temporada", c: A }, { n: "2025-26", c: O }]);
-  const tmax = Math.max(10, ...curT.map(p => p[1]), ...lastT.map(p => p[1]));
-  const tt = niceTicks(tmax, 4);
-  lineChart($("#ch-tot"), { x: [tx0, tx1], y: [0, tt[tt.length - 1]], yTicks: tt, yFmt: v => String(Math.round(v)), yUnit: UNITS === "metric" ? "cm" : "in", height: 190, aria: "Nevada acumulada",
-    series: [{ pts: lastT, c: O }, { pts: curT, c: A, end: true }],
-    tip: { xs: lastT.map(p => p[0]), rows: (x, Y) => { const a = curT.find(p => p[0] === x), b = lastT.find(p => p[0] === x); return { title: fmtD(x), rows: [a ? { n: "Esta temporada", v: len(UNITS === "metric" ? a[1] / 2.54 : a[1]), c: A, py: Y(a[1]) } : null, b ? { n: "2025-26", v: len(UNITS === "metric" ? b[1] / 2.54 : b[1]), c: O, py: Y(b[1]) } : null].filter(Boolean) }; } } });
-  const curP = hist.filter(h => h.trails_open != null).map(h => [d2n(h.date), h.trails_open]);
-  const lastP = last.map(h => [d2n(h.date) + shift, h.trails_open]);
-  const curB = hist.filter(h => h.bb_trails_open != null).map(h => [d2n(h.date), h.bb_trails_open]);
-  const lastB = last.map(h => [d2n(h.date) + shift, h.bb_trails_open]);
-  legend($("#lg-trails"), [{ n: "Esta temporada", c: A }, { n: "2025-26", c: O }, { n: "Back Bowls 2025-26", c: G }]);
-  lineChart($("#ch-trails"), { x: [tx0, tx1], y: [0, 280], yTicks: [0, 70, 140, 210, 280], yFmt: v => String(v), height: 190, aria: "Pistas abiertas por día",
-    series: [{ pts: lastB, c: G, w: 1.5 }, { pts: lastP, c: O }, { pts: curB, c: G, w: 1.5 }, { pts: curP, c: A, end: true }],
-    tip: { xs: lastP.map(p => p[0]), rows: (x, Y) => { const a = curP.find(p => p[0] === x), b = lastP.find(p => p[0] === x), c = lastB.find(p => p[0] === x); return { title: fmtD(x), rows: [a ? { n: "Esta temporada", v: String(a[1]), c: A, py: Y(a[1]) } : null, b ? { n: "2025-26", v: String(b[1]), c: O, py: Y(b[1]) } : null, c ? { n: "Back Bowls 25-26", v: String(c[1]), c: G, py: Y(c[1]) } : null].filter(Boolean) }; } } });
+  renderCompareCharts(sy, A, O, G, toU);
   // table
   const t = $("#t-open");
   t.replaceChildren(el("tr", null, el("th", null, "Temporada"), el("th", null, "Abrieron"), el("th", { class: "n" }, "Agua"), el("th", null, "Qué abrió · fuente")));
@@ -1100,8 +1161,8 @@ async function refreshAll(){
   const getN = (u, must) => fetch(u + "?" + t, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(u + " " + r.status); return r.json(); }).catch(e => { if (must) throw e; return null; });
   let text, cls;
   try {
-    const [l, ins, sat, cm, ms, st, sp] = await Promise.all([getN("data/live.json", true), getN("data/insights.json"), getN("data/sat/index.json"), getN("data/cumbre_model.json"), getN("data/map/status.json"), getN("data/status.json"), getN("data/snowpack.json")]);
-    L = l; INS = ins || INS; SAT = sat || SAT; CM = cm || CM; MAPST = ms || MAPST; STATUS = st || STATUS; SP = sp || SP;
+    const [l, ins, sat, cm, ms, st, sp, vs] = await Promise.all([getN("data/live.json", true), getN("data/insights.json"), getN("data/sat/index.json"), getN("data/cumbre_model.json"), getN("data/map/status.json"), getN("data/status.json"), getN("data/snowpack.json"), getN("data/vail_seasons.json")]);
+    L = l; INS = ins || INS; SAT = sat || SAT; CM = cm || CM; MAPST = ms || MAPST; STATUS = st || STATUS; SP = sp || SP; VS = vs || VS;
     mergeInsights();
     await Promise.all([liveVail(), loadHourly(true)]);
     M = runModel(); renderHeader(); renderFooter(); rerenderAll();
@@ -1120,8 +1181,8 @@ document.addEventListener("click", e => { if (e.target.closest && e.target.close
 document.addEventListener("visibilitychange", () => { if (!document.hidden && S && Date.now() - lastRefresh > 10 * 60 * 1000) refreshAll(); });
 const bust = "t=" + Math.floor(Date.now() / 60000);
 const getJ = (u, must) => fetch(u + "?" + bust).then(r => { if (!r.ok) throw new Error(u + " " + r.status); return r.json(); }).catch(e => { if (must) throw e; return null; });
-Promise.all([getJ("data/static.json", true), getJ("data/live.json", true), getJ("data/insights.json"), getJ("data/sat/index.json"), getJ("data/cumbre_model.json"), getJ("data/map/status.json"), getJ("data/status.json"), getJ("data/snowpack.json")])
-  .then(([s, l, ins, sat, cm, ms, st, sp]) => { S = s; L = l; INS = ins; SAT = sat; CM = cm; MAPST = ms; STATUS = st; SP = sp; mergeInsights(); M = runModel(); renderHeader(); renderFooter(); route(); liveVail().then(ch => { if (ch){ M = runModel(); renderHeader(); rerenderAll(); } }); })
+Promise.all([getJ("data/static.json", true), getJ("data/live.json", true), getJ("data/insights.json"), getJ("data/sat/index.json"), getJ("data/cumbre_model.json"), getJ("data/map/status.json"), getJ("data/status.json"), getJ("data/snowpack.json"), getJ("data/vail_seasons.json")])
+  .then(([s, l, ins, sat, cm, ms, st, sp, vs]) => { S = s; L = l; INS = ins; SAT = sat; CM = cm; MAPST = ms; STATUS = st; SP = sp; VS = vs; mergeInsights(); M = runModel(); renderHeader(); renderFooter(); route(); liveVail().then(ch => { if (ch){ M = runModel(); renderHeader(); rerenderAll(); } }); })
   .catch(err => { $("#fatal").replaceChildren(el("div", { class: "err" }, "No pude cargar los datos (" + err.message + "). Vuelve a abrir la página en un momento.")); route(); });
 
 setInterval(() => { if (L) renderHeader(); }, 60000);
