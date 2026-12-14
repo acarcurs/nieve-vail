@@ -64,7 +64,7 @@ def archive_vail_season(hist, today):
         if st.get("last_season"):
             arch["2025"] = st["last_season"]
     sy = today.year if today.month >= 8 else today.year - 1
-    keep = ("date", "trails_open", "bb_trails_open", "season_total")
+    keep = ("date", "trails_open", "bb_trails_open", "season_total", "base")
     rows = {r["date"]: r for r in arch.get(str(sy), [])}
     for r in hist:
         if r.get("date", "") >= f"{sy}-08-01":

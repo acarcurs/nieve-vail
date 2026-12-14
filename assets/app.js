@@ -909,7 +909,7 @@ function spChart(host, o){
       B.p30[i] != null ? { n: "Normal", v: swe1(B.p30[i]) + "–" + sweFmt(B.p70[i]), c: css("--muted") } : null].filter(Boolean) }));
 }
 // ---------- Nevada acumulada y pistas abiertas: esta temporada contra la que elijas ----------
-let totCmp = null, trailsCmp = null;
+let totCmp = null, trailsCmp = null, baseCmp = null;
 const SNOTEL_SNOW = 14.5;   // pulgadas de nieve por pulgada de agua ganada (calibrado con lo que reportó Vail en 2025-26)
 function vailSeason(y){
   const a = (VS && VS[y]) || (+y === 2025 ? S.last_season : null);
@@ -964,6 +964,23 @@ function renderCompareCharts(sy, A, O, G, toU){
   $("#tot-note").textContent = estimated
     ? `Vail no tiene reporte diario guardado de ${sLab(totCmp)}: esa línea se estima con el agua que ganó la estación SNOTEL Vail Mountain cada día (≈ ${SNOTEL_SNOW} de nieve por 1 de agua). Suele quedar cerca de lo que reporta Vail, pero no es su número oficial.`
     : "Lo que reportó Vail cada día.";
+  // --- Base de nieve (lo que reporta Vail): temporadas con reporte diario guardado
+  const baseYears = [...new Set([...Object.keys(VS || {}), ...(sy > 2025 ? ["2025"] : [])])].filter(y => +y < sy && (vailSeason(y) || []).some(r => r.base != null)).sort((a, b) => b - a);
+  const bsel = $("#base-cmp"); bsel.parentElement.hidden = !baseYears.length;
+  if (baseYears.length && (!baseCmp || !baseYears.includes(baseCmp))) baseCmp = baseYears[0];
+  if (baseYears.length) fillSelect(bsel, baseYears, baseCmp, v => { baseCmp = v; renderHistorial(); });
+  const curBa = hist.filter(h => h.base != null && h.date >= sy + "-08-01").map(h => [d2n(h.date), toU(h.base)]);
+  const cmpBa = baseYears.length ? vailSeason(baseCmp).filter(r => r.base != null).map(r => [seasonX(sy, baseCmp, r.date), toU(r.base)]).filter(p => p[0] != null) : [];
+  const bl = baseYears.length ? sLab(baseCmp) : "";
+  legend($("#lg-base"), [{ n: "Esta temporada", c: A }, ...(bl ? [{ n: bl, c: O }] : [])]);
+  const bmax = Math.max(UNITS === "metric" ? 100 : 40, ...curBa.filter(vis).map(p => p[1]), ...cmpBa.filter(vis).map(p => p[1]));
+  const bt = niceTicks(bmax, 4);
+  lineChart($("#ch-base"), { x: [tx0, tx1], y: [0, bt[bt.length - 1]], yTicks: bt, yFmt: v => String(Math.round(v)), yUnit: UNITS === "metric" ? "cm" : "in", height: 190, aria: "Base de nieve por día",
+    series: [{ pts: cmpBa, c: O }, { pts: curBa, c: A, end: true }],
+    tip: { xs: [...new Set([...cmpBa, ...curBa].map(p => p[0]).filter(x => x >= tx0 && x <= tx1))].sort((a, b) => a - b), rows: (x, Y) => {
+      const a = curBa.find(p => p[0] === x), b = cmpBa.find(p => p[0] === x);
+      return { title: fmtD(x), rows: [a ? { n: "Esta temporada", v: lenU(a[1]), c: A, py: Y(a[1]) } : null, b ? { n: bl, v: lenU(b[1]), c: O, py: Y(b[1]) } : null].filter(Boolean) }; } } });
+  $("#base-note").textContent = "La base que reporta Vail cada día (nieve asentada en la parte media de la montaña). Solo hay reporte diario desde 2025-26; cada temporada se va guardando sola para compararla después.";
   // --- Pistas abiertas: solo hay temporadas con reporte diario guardado (desde 2025-26)
   const trYears = [...new Set([...Object.keys(VS || {}), ...(sy > 2025 ? ["2025"] : [])])].filter(y => +y < sy && vailSeason(y)).sort((a, b) => b - a);
   const tsel = $("#trails-cmp");
